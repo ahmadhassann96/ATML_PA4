@@ -1,0 +1,5 @@
+residual,gamma,chi2,df,p_value,min_expected,max_abs_freq_error,rejected_at_0.01,passes,seconds
+positive,1,24.6921,26,0.536455,600,0.00134,False,True,13.0884
+positive,2,23.8213,26,0.586183,600,0.00158,False,True,14.1301
+positive,4,23.2738,26,0.617413,600,0.00122,False,True,14.066
+target,2,19029.7,26,0,600,0.08666,True,True,12.7594

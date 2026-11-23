@@ -1,0 +1,13 @@
+# Task 1 dependencies (use the course environment lock where it pins other packages).
+# Install a CUDA build of PyTorch matching your GPU first, e.g. for RTX 50xx (Blackwell, sm_120):
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+# Exact versions used for the reported runs are in requirements-lock.txt.
+torch>=2.7
+transformers==4.57.1
+huggingface_hub==0.36.2
+datasets>=3,<5          # same range as atml-pa4-datasets/requirements-public.txt
+accelerate>=1.0
+numpy
+pandas                  # Task 3 analysis
+matplotlib
+pytest

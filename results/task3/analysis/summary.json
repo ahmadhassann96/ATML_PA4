@@ -1,0 +1,55 @@
+{
+ "sampler": {
+  "all_pass": true,
+  "runs": [
+   {
+    "residual": "positive",
+    "gamma": 1,
+    "chi2": 24.692059259259224,
+    "df": 26,
+    "p_value": 0.5364553460152918,
+    "min_expected": 600.0,
+    "max_abs_freq_error": 0.0013400000000000079,
+    "rejected_at_0.01": false,
+    "passes": true,
+    "seconds": 13.088427199982107
+   },
+   {
+    "residual": "positive",
+    "gamma": 2,
+    "chi2": 23.82130555555552,
+    "df": 26,
+    "p_value": 0.5861825670516696,
+    "min_expected": 600.0,
+    "max_abs_freq_error": 0.001579999999999998,
+    "rejected_at_0.01": false,
+    "passes": true,
+    "seconds": 14.13006409999798
+   },
+   {
+    "residual": "positive",
+    "gamma": 4,
+    "chi2": 23.273833333333396,
+    "df": 26,
+    "p_value": 0.6174132594769911,
+    "min_expected": 600.0,
+    "max_abs_freq_error": 0.0012199999999999989,
+    "rejected_at_0.01": false,
+    "passes": true,
+    "seconds": 14.066026000014972
+   },
+   {
+    "residual": "target",
+    "gamma": 2,
+    "chi2": 19029.659266666673,
+    "df": 26,
+    "p_value": 0.0,
+    "min_expected": 600.0,
+    "max_abs_freq_error": 0.08665999999999999,
+    "rejected_at_0.01": true,
+    "passes": true,
+    "seconds": 12.759429700003238
+   }
+  ]
+ }
+}

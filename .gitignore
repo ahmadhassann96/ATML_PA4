@@ -1,0 +1,12 @@
+# course data repository (clone separately; do not commit raw datasets)
+atml-pa4-datasets/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+results/task2/mqar_cache/
+results/task3/checkpoints/merged/
+
+# course handout (not part of the submission code)
+ATML_PA4.pdf.pdf

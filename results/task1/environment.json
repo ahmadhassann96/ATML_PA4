@@ -1,0 +1,65 @@
+{
+ "env": {
+  "python": "3.11.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.1",
+  "cuda_available": true,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "seed": 6304,
+  "huggingface_hub": "0.36.2",
+  "cuda_device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda_capability": "12.0",
+  "cuda_runtime": "12.8",
+  "model_id": "Qwen/Qwen2.5-1.5B",
+  "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "dtype": "torch.float16",
+  "attn_implementation": "sdpa",
+  "tokenizer": "Qwen/Qwen2.5-1.5B",
+  "tokenizer_class": "Qwen2TokenizerFast"
+ },
+ "config": {
+  "model_id": "Qwen/Qwen2.5-1.5B",
+  "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "data_dir": "D:\\Junior\\CS6304 - ATML\\PA4\\atml-pa4-datasets\\data\\public_locked",
+  "results_dir": "D:\\Junior\\CS6304 - ATML\\PA4\\results\\task1",
+  "micro_bs": 8,
+  "eval_bs": 4,
+  "group_size": 128,
+  "awq_grid": [
+   0.0,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95,
+   1.0
+  ],
+  "p3_bounds": [
+   0.1,
+   0.85
+  ],
+  "latency_reps": 5,
+  "latency_warmup": 2,
+  "bootstrap_samples": 10000
+ },
+ "inventory": {
+  "n_eligible": 1310195712,
+  "n_other": 233518592,
+  "n_total_unique": 1543714304,
+  "tied_embeddings": true
+ }
+}
