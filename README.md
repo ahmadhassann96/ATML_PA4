@@ -185,6 +185,12 @@ python -m task3.analysis
 ```
 
 `--limit N`, `--drafts ...` (bench) and `--quota-scale 0.01` (distill) are for smoke tests only.
+
+**Kaggle.** [`kaggle/task3_kaggle.ipynb`](kaggle/task3_kaggle.ipynb) runs all of the GPU steps above on a Kaggle T4
+(Internet on): it clones this repo and the course data repo, pins the same HF revisions, rebuilds and checksum-verifies
+the GSM8K selections, and runs each stage only if it is not finished. It stops starting work before Kaggle's 12-hour
+limit; to continue, add the previous version's output as an input and run it again. Download `task3_results.zip`
+at the end and unzip it into `results/task3/`. Run every Task 3 session on the same GPU type.
 Merged drafts (~1 GB each) are written to `results/task3/checkpoints/merged/` (git-ignored); adapters (~4 MB) are kept.
 
 ### Method conventions
