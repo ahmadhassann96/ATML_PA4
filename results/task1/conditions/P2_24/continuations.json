@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " located in the city of Paris. The capital of France is located in the city of Paris. The capital of France is located in the city of Paris. The"
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " his first book on the subject of the theory of the universe. He was a physicist, who was able to write about the subject of the universe. He was"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    return fibonacci(n)\n\ndef fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n    return fibonacci(n)\n\ndef fibonacci(n):\n    \"\"\"Return the n"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " the colors of the three primary colors. The primary colors are the colors of the three primary colors. The primary colors are the colors of the three primary colors."
+ }
+]

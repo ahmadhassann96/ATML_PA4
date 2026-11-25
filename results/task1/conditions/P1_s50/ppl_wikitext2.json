@@ -1,0 +1,2193 @@
+{
+ "n_scored_tokens": 50000,
+ "n_windows": 437,
+ "mean_nll": 4.850479176177979,
+ "ppl": 127.80161466537479,
+ "per_window": [
+  {
+   "id": "wikitext2_test-1-0",
+   "nll_sum": 51.96786880493164,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-3-0",
+   "nll_sum": 907.964111328125,
+   "n": 201
+  },
+  {
+   "id": "wikitext2_test-4-0",
+   "nll_sum": 932.181884765625,
+   "n": 221
+  },
+  {
+   "id": "wikitext2_test-6-0",
+   "nll_sum": 56.84061813354492,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-9-0",
+   "nll_sum": 100.9589614868164,
+   "n": 17
+  },
+  {
+   "id": "wikitext2_test-11-0",
+   "nll_sum": 751.283203125,
+   "n": 162
+  },
+  {
+   "id": "wikitext2_test-12-0",
+   "nll_sum": 1188.4908447265625,
+   "n": 230
+  },
+  {
+   "id": "wikitext2_test-14-0",
+   "nll_sum": 106.08708190917969,
+   "n": 13
+  },
+  {
+   "id": "wikitext2_test-16-0",
+   "nll_sum": 1040.18359375,
+   "n": 219
+  },
+  {
+   "id": "wikitext2_test-17-0",
+   "nll_sum": 1272.304931640625,
+   "n": 268
+  },
+  {
+   "id": "wikitext2_test-19-0",
+   "nll_sum": 58.9906120300293,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-22-0",
+   "nll_sum": 74.2635269165039,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-25-0",
+   "nll_sum": 74.75161743164062,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-28-0",
+   "nll_sum": 72.71476745605469,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-32-0",
+   "nll_sum": 38.76849365234375,
+   "n": 4
+  },
+  {
+   "id": "wikitext2_test-34-0",
+   "nll_sum": 529.3618774414062,
+   "n": 118
+  },
+  {
+   "id": "wikitext2_test-35-0",
+   "nll_sum": 593.8056030273438,
+   "n": 121
+  },
+  {
+   "id": "wikitext2_test-37-0",
+   "nll_sum": 50.68757247924805,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-39-0",
+   "nll_sum": 971.804443359375,
+   "n": 190
+  },
+  {
+   "id": "wikitext2_test-41-0",
+   "nll_sum": 81.03044128417969,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-43-0",
+   "nll_sum": 477.50225830078125,
+   "n": 100
+  },
+  {
+   "id": "wikitext2_test-44-0",
+   "nll_sum": 254.42788696289062,
+   "n": 59
+  },
+  {
+   "id": "wikitext2_test-45-0",
+   "nll_sum": 353.23291015625,
+   "n": 62
+  },
+  {
+   "id": "wikitext2_test-46-0",
+   "nll_sum": 691.1697998046875,
+   "n": 136
+  },
+  {
+   "id": "wikitext2_test-47-0",
+   "nll_sum": 314.494384765625,
+   "n": 68
+  },
+  {
+   "id": "wikitext2_test-48-0",
+   "nll_sum": 727.8887939453125,
+   "n": 145
+  },
+  {
+   "id": "wikitext2_test-49-0",
+   "nll_sum": 817.7763671875,
+   "n": 194
+  },
+  {
+   "id": "wikitext2_test-50-0",
+   "nll_sum": 343.0385437011719,
+   "n": 68
+  },
+  {
+   "id": "wikitext2_test-52-0",
+   "nll_sum": 70.30931854248047,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-54-0",
+   "nll_sum": 1021.47802734375,
+   "n": 207
+  },
+  {
+   "id": "wikitext2_test-55-0",
+   "nll_sum": 174.89453125,
+   "n": 28
+  },
+  {
+   "id": "wikitext2_test-56-0",
+   "nll_sum": 466.857666015625,
+   "n": 102
+  },
+  {
+   "id": "wikitext2_test-57-0",
+   "nll_sum": 907.55517578125,
+   "n": 186
+  },
+  {
+   "id": "wikitext2_test-58-0",
+   "nll_sum": 155.11614990234375,
+   "n": 24
+  },
+  {
+   "id": "wikitext2_test-59-0",
+   "nll_sum": 333.6645812988281,
+   "n": 63
+  },
+  {
+   "id": "wikitext2_test-61-0",
+   "nll_sum": 83.34043884277344,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-63-0",
+   "nll_sum": 953.9928588867188,
+   "n": 196
+  },
+  {
+   "id": "wikitext2_test-65-0",
+   "nll_sum": 81.52529907226562,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-67-0",
+   "nll_sum": 923.47607421875,
+   "n": 192
+  },
+  {
+   "id": "wikitext2_test-68-0",
+   "nll_sum": 437.65130615234375,
+   "n": 95
+  },
+  {
+   "id": "wikitext2_test-69-0",
+   "nll_sum": 220.72535705566406,
+   "n": 47
+  },
+  {
+   "id": "wikitext2_test-70-0",
+   "nll_sum": 359.47900390625,
+   "n": 63
+  },
+  {
+   "id": "wikitext2_test-72-0",
+   "nll_sum": 51.343406677246094,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-74-0",
+   "nll_sum": 125.30809783935547,
+   "n": 26
+  },
+  {
+   "id": "wikitext2_test-76-0",
+   "nll_sum": 74.90914916992188,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-78-0",
+   "nll_sum": 557.7168579101562,
+   "n": 110
+  },
+  {
+   "id": "wikitext2_test-79-0",
+   "nll_sum": 382.1038513183594,
+   "n": 70
+  },
+  {
+   "id": "wikitext2_test-81-0",
+   "nll_sum": 86.84505462646484,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-83-0",
+   "nll_sum": 586.5020751953125,
+   "n": 110
+  },
+  {
+   "id": "wikitext2_test-84-0",
+   "nll_sum": 447.02154541015625,
+   "n": 75
+  },
+  {
+   "id": "wikitext2_test-85-0",
+   "nll_sum": 423.3510437011719,
+   "n": 81
+  },
+  {
+   "id": "wikitext2_test-87-0",
+   "nll_sum": 82.05963134765625,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-89-0",
+   "nll_sum": 1375.2457275390625,
+   "n": 267
+  },
+  {
+   "id": "wikitext2_test-90-0",
+   "nll_sum": 661.9439697265625,
+   "n": 114
+  },
+  {
+   "id": "wikitext2_test-91-0",
+   "nll_sum": 163.6475830078125,
+   "n": 34
+  },
+  {
+   "id": "wikitext2_test-92-0",
+   "nll_sum": 462.0997314453125,
+   "n": 85
+  },
+  {
+   "id": "wikitext2_test-94-0",
+   "nll_sum": 59.77656936645508,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-96-0",
+   "nll_sum": 353.10650634765625,
+   "n": 75
+  },
+  {
+   "id": "wikitext2_test-97-0",
+   "nll_sum": 506.8946228027344,
+   "n": 95
+  },
+  {
+   "id": "wikitext2_test-98-0",
+   "nll_sum": 677.1861572265625,
+   "n": 138
+  },
+  {
+   "id": "wikitext2_test-99-0",
+   "nll_sum": 1238.27685546875,
+   "n": 250
+  },
+  {
+   "id": "wikitext2_test-100-0",
+   "nll_sum": 677.5325927734375,
+   "n": 133
+  },
+  {
+   "id": "wikitext2_test-101-0",
+   "nll_sum": 339.74603271484375,
+   "n": 72
+  },
+  {
+   "id": "wikitext2_test-103-0",
+   "nll_sum": 104.56806945800781,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-105-0",
+   "nll_sum": 364.2596740722656,
+   "n": 77
+  },
+  {
+   "id": "wikitext2_test-106-0",
+   "nll_sum": 1785.90869140625,
+   "n": 367
+  },
+  {
+   "id": "wikitext2_test-107-0",
+   "nll_sum": 1424.608642578125,
+   "n": 289
+  },
+  {
+   "id": "wikitext2_test-109-0",
+   "nll_sum": 56.45850372314453,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-111-0",
+   "nll_sum": 1142.31640625,
+   "n": 224
+  },
+  {
+   "id": "wikitext2_test-112-0",
+   "nll_sum": 736.1693115234375,
+   "n": 124
+  },
+  {
+   "id": "wikitext2_test-113-0",
+   "nll_sum": 244.22879028320312,
+   "n": 38
+  },
+  {
+   "id": "wikitext2_test-116-0",
+   "nll_sum": 72.75563049316406,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-118-0",
+   "nll_sum": 753.48681640625,
+   "n": 155
+  },
+  {
+   "id": "wikitext2_test-119-0",
+   "nll_sum": 763.959716796875,
+   "n": 172
+  },
+  {
+   "id": "wikitext2_test-120-0",
+   "nll_sum": 689.4581298828125,
+   "n": 131
+  },
+  {
+   "id": "wikitext2_test-121-0",
+   "nll_sum": 265.3026123046875,
+   "n": 56
+  },
+  {
+   "id": "wikitext2_test-123-0",
+   "nll_sum": 74.95625305175781,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-125-0",
+   "nll_sum": 868.168701171875,
+   "n": 167
+  },
+  {
+   "id": "wikitext2_test-126-0",
+   "nll_sum": 682.66552734375,
+   "n": 180
+  },
+  {
+   "id": "wikitext2_test-128-0",
+   "nll_sum": 73.57766723632812,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-130-0",
+   "nll_sum": 1160.952880859375,
+   "n": 220
+  },
+  {
+   "id": "wikitext2_test-131-0",
+   "nll_sum": 1266.1822509765625,
+   "n": 225
+  },
+  {
+   "id": "wikitext2_test-133-0",
+   "nll_sum": 61.05625915527344,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-135-0",
+   "nll_sum": 1010.7774658203125,
+   "n": 330
+  },
+  {
+   "id": "wikitext2_test-136-0",
+   "nll_sum": 1066.133544921875,
+   "n": 270
+  },
+  {
+   "id": "wikitext2_test-138-0",
+   "nll_sum": 53.54988479614258,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-140-0",
+   "nll_sum": 517.7940673828125,
+   "n": 93
+  },
+  {
+   "id": "wikitext2_test-141-0",
+   "nll_sum": 1088.8922119140625,
+   "n": 206
+  },
+  {
+   "id": "wikitext2_test-142-0",
+   "nll_sum": 774.2203369140625,
+   "n": 162
+  },
+  {
+   "id": "wikitext2_test-143-0",
+   "nll_sum": 893.4388427734375,
+   "n": 139
+  },
+  {
+   "id": "wikitext2_test-145-0",
+   "nll_sum": 73.38516998291016,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-147-0",
+   "nll_sum": 1103.20166015625,
+   "n": 288
+  },
+  {
+   "id": "wikitext2_test-149-0",
+   "nll_sum": 65.89193725585938,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-151-0",
+   "nll_sum": 21.65798568725586,
+   "n": 2
+  },
+  {
+   "id": "wikitext2_test-152-0",
+   "nll_sum": 62.643123626708984,
+   "n": 11
+  },
+  {
+   "id": "wikitext2_test-153-0",
+   "nll_sum": 74.26289367675781,
+   "n": 11
+  },
+  {
+   "id": "wikitext2_test-155-0",
+   "nll_sum": 74.93246459960938,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-157-0",
+   "nll_sum": 129.65255737304688,
+   "n": 15
+  },
+  {
+   "id": "wikitext2_test-158-0",
+   "nll_sum": 79.38184356689453,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-159-0",
+   "nll_sum": 67.18370056152344,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-160-0",
+   "nll_sum": 96.4447250366211,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-161-0",
+   "nll_sum": 53.79640197753906,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-162-0",
+   "nll_sum": 90.88908386230469,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-163-0",
+   "nll_sum": 43.65209197998047,
+   "n": 4
+  },
+  {
+   "id": "wikitext2_test-164-0",
+   "nll_sum": 129.687255859375,
+   "n": 15
+  },
+  {
+   "id": "wikitext2_test-165-0",
+   "nll_sum": 90.20698547363281,
+   "n": 11
+  },
+  {
+   "id": "wikitext2_test-167-0",
+   "nll_sum": 56.45497131347656,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-170-0",
+   "nll_sum": 59.106773376464844,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-173-0",
+   "nll_sum": 60.48868942260742,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-177-0",
+   "nll_sum": 91.09337615966797,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-179-0",
+   "nll_sum": 697.7994384765625,
+   "n": 142
+  },
+  {
+   "id": "wikitext2_test-180-0",
+   "nll_sum": 1160.914306640625,
+   "n": 241
+  },
+  {
+   "id": "wikitext2_test-182-0",
+   "nll_sum": 58.962188720703125,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-184-0",
+   "nll_sum": 467.00335693359375,
+   "n": 107
+  },
+  {
+   "id": "wikitext2_test-185-0",
+   "nll_sum": 984.215087890625,
+   "n": 235
+  },
+  {
+   "id": "wikitext2_test-186-0",
+   "nll_sum": 789.2550048828125,
+   "n": 167
+  },
+  {
+   "id": "wikitext2_test-187-0",
+   "nll_sum": 785.8074951171875,
+   "n": 188
+  },
+  {
+   "id": "wikitext2_test-189-0",
+   "nll_sum": 68.54855346679688,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-191-0",
+   "nll_sum": 1966.04150390625,
+   "n": 443
+  },
+  {
+   "id": "wikitext2_test-192-0",
+   "nll_sum": 604.605712890625,
+   "n": 174
+  },
+  {
+   "id": "wikitext2_test-193-0",
+   "nll_sum": 818.6428833007812,
+   "n": 223
+  },
+  {
+   "id": "wikitext2_test-195-0",
+   "nll_sum": 82.64868927001953,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-197-0",
+   "nll_sum": 1685.0115966796875,
+   "n": 511
+  },
+  {
+   "id": "wikitext2_test-197-512",
+   "nll_sum": 119.62062072753906,
+   "n": 20
+  },
+  {
+   "id": "wikitext2_test-198-0",
+   "nll_sum": 1012.8220825195312,
+   "n": 284
+  },
+  {
+   "id": "wikitext2_test-200-0",
+   "nll_sum": 81.14756774902344,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-202-0",
+   "nll_sum": 997.7737426757812,
+   "n": 226
+  },
+  {
+   "id": "wikitext2_test-203-0",
+   "nll_sum": 926.6103515625,
+   "n": 251
+  },
+  {
+   "id": "wikitext2_test-204-0",
+   "nll_sum": 1590.0224609375,
+   "n": 486
+  },
+  {
+   "id": "wikitext2_test-205-0",
+   "nll_sum": 923.6271362304688,
+   "n": 241
+  },
+  {
+   "id": "wikitext2_test-206-0",
+   "nll_sum": 1384.466064453125,
+   "n": 319
+  },
+  {
+   "id": "wikitext2_test-208-0",
+   "nll_sum": 78.69083404541016,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-210-0",
+   "nll_sum": 1055.4169921875,
+   "n": 285
+  },
+  {
+   "id": "wikitext2_test-211-0",
+   "nll_sum": 1086.256591796875,
+   "n": 230
+  },
+  {
+   "id": "wikitext2_test-213-0",
+   "nll_sum": 100.46537780761719,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-215-0",
+   "nll_sum": 1313.050537109375,
+   "n": 333
+  },
+  {
+   "id": "wikitext2_test-217-0",
+   "nll_sum": 74.85340881347656,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-219-0",
+   "nll_sum": 785.2261962890625,
+   "n": 169
+  },
+  {
+   "id": "wikitext2_test-221-0",
+   "nll_sum": 85.29498291015625,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-223-0",
+   "nll_sum": 1257.0238037109375,
+   "n": 266
+  },
+  {
+   "id": "wikitext2_test-225-0",
+   "nll_sum": 90.86196899414062,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-227-0",
+   "nll_sum": 1099.4989013671875,
+   "n": 256
+  },
+  {
+   "id": "wikitext2_test-229-0",
+   "nll_sum": 96.2803955078125,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-231-0",
+   "nll_sum": 1129.8236083984375,
+   "n": 272
+  },
+  {
+   "id": "wikitext2_test-232-0",
+   "nll_sum": 1077.813232421875,
+   "n": 269
+  },
+  {
+   "id": "wikitext2_test-233-0",
+   "nll_sum": 473.5401611328125,
+   "n": 80
+  },
+  {
+   "id": "wikitext2_test-235-0",
+   "nll_sum": 80.21852111816406,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-237-0",
+   "nll_sum": 841.90283203125,
+   "n": 187
+  },
+  {
+   "id": "wikitext2_test-238-0",
+   "nll_sum": 783.1114501953125,
+   "n": 220
+  },
+  {
+   "id": "wikitext2_test-240-0",
+   "nll_sum": 53.959285736083984,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-243-0",
+   "nll_sum": 54.88444137573242,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-245-0",
+   "nll_sum": 1927.8466796875,
+   "n": 428
+  },
+  {
+   "id": "wikitext2_test-247-0",
+   "nll_sum": 77.31640625,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-249-0",
+   "nll_sum": 626.9039306640625,
+   "n": 119
+  },
+  {
+   "id": "wikitext2_test-250-0",
+   "nll_sum": 1006.2704467773438,
+   "n": 194
+  },
+  {
+   "id": "wikitext2_test-251-0",
+   "nll_sum": 525.6710205078125,
+   "n": 104
+  },
+  {
+   "id": "wikitext2_test-252-0",
+   "nll_sum": 676.5020141601562,
+   "n": 131
+  },
+  {
+   "id": "wikitext2_test-254-0",
+   "nll_sum": 135.19155883789062,
+   "n": 14
+  },
+  {
+   "id": "wikitext2_test-256-0",
+   "nll_sum": 1560.184326171875,
+   "n": 331
+  },
+  {
+   "id": "wikitext2_test-257-0",
+   "nll_sum": 1069.1790771484375,
+   "n": 209
+  },
+  {
+   "id": "wikitext2_test-258-0",
+   "nll_sum": 1449.32373046875,
+   "n": 277
+  },
+  {
+   "id": "wikitext2_test-259-0",
+   "nll_sum": 1007.4351806640625,
+   "n": 183
+  },
+  {
+   "id": "wikitext2_test-260-0",
+   "nll_sum": 1391.130859375,
+   "n": 265
+  },
+  {
+   "id": "wikitext2_test-261-0",
+   "nll_sum": 1174.801513671875,
+   "n": 232
+  },
+  {
+   "id": "wikitext2_test-264-0",
+   "nll_sum": 50.495079040527344,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-266-0",
+   "nll_sum": 782.0616455078125,
+   "n": 196
+  },
+  {
+   "id": "wikitext2_test-267-0",
+   "nll_sum": 472.6258239746094,
+   "n": 105
+  },
+  {
+   "id": "wikitext2_test-269-0",
+   "nll_sum": 53.900779724121094,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-271-0",
+   "nll_sum": 1146.34814453125,
+   "n": 282
+  },
+  {
+   "id": "wikitext2_test-272-0",
+   "nll_sum": 600.3572387695312,
+   "n": 124
+  },
+  {
+   "id": "wikitext2_test-274-0",
+   "nll_sum": 52.04035568237305,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-276-0",
+   "nll_sum": 1570.6138916015625,
+   "n": 290
+  },
+  {
+   "id": "wikitext2_test-277-0",
+   "nll_sum": 1144.504638671875,
+   "n": 274
+  },
+  {
+   "id": "wikitext2_test-278-0",
+   "nll_sum": 472.694091796875,
+   "n": 103
+  },
+  {
+   "id": "wikitext2_test-279-0",
+   "nll_sum": 988.321533203125,
+   "n": 197
+  },
+  {
+   "id": "wikitext2_test-280-0",
+   "nll_sum": 460.9878845214844,
+   "n": 94
+  },
+  {
+   "id": "wikitext2_test-282-0",
+   "nll_sum": 59.314613342285156,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-284-0",
+   "nll_sum": 610.9992065429688,
+   "n": 142
+  },
+  {
+   "id": "wikitext2_test-285-0",
+   "nll_sum": 504.3940734863281,
+   "n": 115
+  },
+  {
+   "id": "wikitext2_test-286-0",
+   "nll_sum": 1155.234130859375,
+   "n": 239
+  },
+  {
+   "id": "wikitext2_test-287-0",
+   "nll_sum": 688.654052734375,
+   "n": 118
+  },
+  {
+   "id": "wikitext2_test-288-0",
+   "nll_sum": 521.5496826171875,
+   "n": 117
+  },
+  {
+   "id": "wikitext2_test-290-0",
+   "nll_sum": 53.120094299316406,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-292-0",
+   "nll_sum": 638.691650390625,
+   "n": 120
+  },
+  {
+   "id": "wikitext2_test-295-0",
+   "nll_sum": 81.58930969238281,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-297-0",
+   "nll_sum": 816.9249267578125,
+   "n": 182
+  },
+  {
+   "id": "wikitext2_test-298-0",
+   "nll_sum": 821.9820556640625,
+   "n": 160
+  },
+  {
+   "id": "wikitext2_test-299-0",
+   "nll_sum": 334.16656494140625,
+   "n": 63
+  },
+  {
+   "id": "wikitext2_test-301-0",
+   "nll_sum": 63.225791931152344,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-303-0",
+   "nll_sum": 1399.744140625,
+   "n": 325
+  },
+  {
+   "id": "wikitext2_test-304-0",
+   "nll_sum": 1221.0057373046875,
+   "n": 262
+  },
+  {
+   "id": "wikitext2_test-306-0",
+   "nll_sum": 75.77073669433594,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-308-0",
+   "nll_sum": 944.1489868164062,
+   "n": 165
+  },
+  {
+   "id": "wikitext2_test-309-0",
+   "nll_sum": 1486.10009765625,
+   "n": 344
+  },
+  {
+   "id": "wikitext2_test-310-0",
+   "nll_sum": 1201.869384765625,
+   "n": 315
+  },
+  {
+   "id": "wikitext2_test-311-0",
+   "nll_sum": 1420.5946044921875,
+   "n": 265
+  },
+  {
+   "id": "wikitext2_test-312-0",
+   "nll_sum": 1621.878173828125,
+   "n": 323
+  },
+  {
+   "id": "wikitext2_test-313-0",
+   "nll_sum": 787.0235595703125,
+   "n": 139
+  },
+  {
+   "id": "wikitext2_test-314-0",
+   "nll_sum": 1104.71728515625,
+   "n": 236
+  },
+  {
+   "id": "wikitext2_test-316-0",
+   "nll_sum": 56.39112091064453,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-318-0",
+   "nll_sum": 145.52017211914062,
+   "n": 24
+  },
+  {
+   "id": "wikitext2_test-319-0",
+   "nll_sum": 631.272216796875,
+   "n": 123
+  },
+  {
+   "id": "wikitext2_test-322-0",
+   "nll_sum": 77.97396850585938,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-324-0",
+   "nll_sum": 452.653564453125,
+   "n": 115
+  },
+  {
+   "id": "wikitext2_test-325-0",
+   "nll_sum": 471.749755859375,
+   "n": 107
+  },
+  {
+   "id": "wikitext2_test-326-0",
+   "nll_sum": 426.014404296875,
+   "n": 90
+  },
+  {
+   "id": "wikitext2_test-328-0",
+   "nll_sum": 58.927032470703125,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-331-0",
+   "nll_sum": 96.31965637207031,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-333-0",
+   "nll_sum": 1089.326904296875,
+   "n": 228
+  },
+  {
+   "id": "wikitext2_test-334-0",
+   "nll_sum": 1481.0693359375,
+   "n": 340
+  },
+  {
+   "id": "wikitext2_test-336-0",
+   "nll_sum": 85.17816162109375,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-338-0",
+   "nll_sum": 674.935302734375,
+   "n": 137
+  },
+  {
+   "id": "wikitext2_test-339-0",
+   "nll_sum": 613.3899536132812,
+   "n": 128
+  },
+  {
+   "id": "wikitext2_test-341-0",
+   "nll_sum": 54.02753829956055,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-343-0",
+   "nll_sum": 901.984130859375,
+   "n": 236
+  },
+  {
+   "id": "wikitext2_test-344-0",
+   "nll_sum": 568.8232421875,
+   "n": 116
+  },
+  {
+   "id": "wikitext2_test-345-0",
+   "nll_sum": 919.5406494140625,
+   "n": 196
+  },
+  {
+   "id": "wikitext2_test-347-0",
+   "nll_sum": 97.19149780273438,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-349-0",
+   "nll_sum": 1021.939208984375,
+   "n": 205
+  },
+  {
+   "id": "wikitext2_test-350-0",
+   "nll_sum": 781.59716796875,
+   "n": 149
+  },
+  {
+   "id": "wikitext2_test-351-0",
+   "nll_sum": 718.6484985351562,
+   "n": 139
+  },
+  {
+   "id": "wikitext2_test-352-0",
+   "nll_sum": 454.02349853515625,
+   "n": 95
+  },
+  {
+   "id": "wikitext2_test-353-0",
+   "nll_sum": 723.7383422851562,
+   "n": 143
+  },
+  {
+   "id": "wikitext2_test-355-0",
+   "nll_sum": 92.78787994384766,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-357-0",
+   "nll_sum": 649.851806640625,
+   "n": 123
+  },
+  {
+   "id": "wikitext2_test-358-0",
+   "nll_sum": 713.14453125,
+   "n": 133
+  },
+  {
+   "id": "wikitext2_test-359-0",
+   "nll_sum": 1009.9208374023438,
+   "n": 203
+  },
+  {
+   "id": "wikitext2_test-360-0",
+   "nll_sum": 814.1087646484375,
+   "n": 166
+  },
+  {
+   "id": "wikitext2_test-361-0",
+   "nll_sum": 653.8299560546875,
+   "n": 123
+  },
+  {
+   "id": "wikitext2_test-362-0",
+   "nll_sum": 955.677978515625,
+   "n": 165
+  },
+  {
+   "id": "wikitext2_test-363-0",
+   "nll_sum": 615.4804077148438,
+   "n": 104
+  },
+  {
+   "id": "wikitext2_test-364-0",
+   "nll_sum": 889.3653564453125,
+   "n": 168
+  },
+  {
+   "id": "wikitext2_test-365-0",
+   "nll_sum": 1426.98046875,
+   "n": 304
+  },
+  {
+   "id": "wikitext2_test-367-0",
+   "nll_sum": 121.30924987792969,
+   "n": 13
+  },
+  {
+   "id": "wikitext2_test-369-0",
+   "nll_sum": 1166.60400390625,
+   "n": 290
+  },
+  {
+   "id": "wikitext2_test-370-0",
+   "nll_sum": 570.6443481445312,
+   "n": 103
+  },
+  {
+   "id": "wikitext2_test-371-0",
+   "nll_sum": 953.264892578125,
+   "n": 185
+  },
+  {
+   "id": "wikitext2_test-372-0",
+   "nll_sum": 592.615478515625,
+   "n": 108
+  },
+  {
+   "id": "wikitext2_test-373-0",
+   "nll_sum": 925.1757202148438,
+   "n": 180
+  },
+  {
+   "id": "wikitext2_test-374-0",
+   "nll_sum": 1475.5831298828125,
+   "n": 269
+  },
+  {
+   "id": "wikitext2_test-376-0",
+   "nll_sum": 111.23997497558594,
+   "n": 12
+  },
+  {
+   "id": "wikitext2_test-378-0",
+   "nll_sum": 1178.70654296875,
+   "n": 250
+  },
+  {
+   "id": "wikitext2_test-379-0",
+   "nll_sum": 736.2258911132812,
+   "n": 153
+  },
+  {
+   "id": "wikitext2_test-380-0",
+   "nll_sum": 960.0313720703125,
+   "n": 206
+  },
+  {
+   "id": "wikitext2_test-381-0",
+   "nll_sum": 1257.7618408203125,
+   "n": 247
+  },
+  {
+   "id": "wikitext2_test-383-0",
+   "nll_sum": 76.78292083740234,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-385-0",
+   "nll_sum": 945.190673828125,
+   "n": 186
+  },
+  {
+   "id": "wikitext2_test-386-0",
+   "nll_sum": 842.093994140625,
+   "n": 169
+  },
+  {
+   "id": "wikitext2_test-387-0",
+   "nll_sum": 1038.321533203125,
+   "n": 246
+  },
+  {
+   "id": "wikitext2_test-388-0",
+   "nll_sum": 545.4417724609375,
+   "n": 111
+  },
+  {
+   "id": "wikitext2_test-390-0",
+   "nll_sum": 87.965576171875,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-392-0",
+   "nll_sum": 761.5364379882812,
+   "n": 134
+  },
+  {
+   "id": "wikitext2_test-393-0",
+   "nll_sum": 995.137939453125,
+   "n": 192
+  },
+  {
+   "id": "wikitext2_test-394-0",
+   "nll_sum": 1086.55224609375,
+   "n": 211
+  },
+  {
+   "id": "wikitext2_test-396-0",
+   "nll_sum": 119.80451965332031,
+   "n": 13
+  },
+  {
+   "id": "wikitext2_test-398-0",
+   "nll_sum": 1058.30712890625,
+   "n": 225
+  },
+  {
+   "id": "wikitext2_test-399-0",
+   "nll_sum": 918.3692626953125,
+   "n": 160
+  },
+  {
+   "id": "wikitext2_test-400-0",
+   "nll_sum": 769.80615234375,
+   "n": 150
+  },
+  {
+   "id": "wikitext2_test-401-0",
+   "nll_sum": 1116.724853515625,
+   "n": 198
+  },
+  {
+   "id": "wikitext2_test-402-0",
+   "nll_sum": 1244.348388671875,
+   "n": 217
+  },
+  {
+   "id": "wikitext2_test-403-0",
+   "nll_sum": 1375.9039306640625,
+   "n": 262
+  },
+  {
+   "id": "wikitext2_test-404-0",
+   "nll_sum": 660.324462890625,
+   "n": 123
+  },
+  {
+   "id": "wikitext2_test-406-0",
+   "nll_sum": 82.82559204101562,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-408-0",
+   "nll_sum": 827.5563354492188,
+   "n": 165
+  },
+  {
+   "id": "wikitext2_test-409-0",
+   "nll_sum": 841.2053833007812,
+   "n": 150
+  },
+  {
+   "id": "wikitext2_test-410-0",
+   "nll_sum": 957.214111328125,
+   "n": 211
+  },
+  {
+   "id": "wikitext2_test-411-0",
+   "nll_sum": 642.1790771484375,
+   "n": 106
+  },
+  {
+   "id": "wikitext2_test-413-0",
+   "nll_sum": 144.564208984375,
+   "n": 17
+  },
+  {
+   "id": "wikitext2_test-415-0",
+   "nll_sum": 937.447265625,
+   "n": 176
+  },
+  {
+   "id": "wikitext2_test-416-0",
+   "nll_sum": 670.995361328125,
+   "n": 148
+  },
+  {
+   "id": "wikitext2_test-417-0",
+   "nll_sum": 1043.379150390625,
+   "n": 241
+  },
+  {
+   "id": "wikitext2_test-419-0",
+   "nll_sum": 95.6760025024414,
+   "n": 11
+  },
+  {
+   "id": "wikitext2_test-421-0",
+   "nll_sum": 430.7821960449219,
+   "n": 88
+  },
+  {
+   "id": "wikitext2_test-422-0",
+   "nll_sum": 563.166748046875,
+   "n": 113
+  },
+  {
+   "id": "wikitext2_test-423-0",
+   "nll_sum": 1364.74365234375,
+   "n": 282
+  },
+  {
+   "id": "wikitext2_test-424-0",
+   "nll_sum": 801.7972412109375,
+   "n": 152
+  },
+  {
+   "id": "wikitext2_test-425-0",
+   "nll_sum": 1492.3890380859375,
+   "n": 323
+  },
+  {
+   "id": "wikitext2_test-426-0",
+   "nll_sum": 1020.923095703125,
+   "n": 244
+  },
+  {
+   "id": "wikitext2_test-427-0",
+   "nll_sum": 666.009765625,
+   "n": 128
+  },
+  {
+   "id": "wikitext2_test-429-0",
+   "nll_sum": 121.15293884277344,
+   "n": 12
+  },
+  {
+   "id": "wikitext2_test-431-0",
+   "nll_sum": 975.340087890625,
+   "n": 200
+  },
+  {
+   "id": "wikitext2_test-432-0",
+   "nll_sum": 770.8599243164062,
+   "n": 150
+  },
+  {
+   "id": "wikitext2_test-433-0",
+   "nll_sum": 756.77294921875,
+   "n": 158
+  },
+  {
+   "id": "wikitext2_test-434-0",
+   "nll_sum": 234.91146850585938,
+   "n": 43
+  },
+  {
+   "id": "wikitext2_test-436-0",
+   "nll_sum": 88.580810546875,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-438-0",
+   "nll_sum": 747.1099243164062,
+   "n": 152
+  },
+  {
+   "id": "wikitext2_test-440-0",
+   "nll_sum": 56.37638473510742,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-442-0",
+   "nll_sum": 536.796630859375,
+   "n": 129
+  },
+  {
+   "id": "wikitext2_test-443-0",
+   "nll_sum": 721.5071411132812,
+   "n": 165
+  },
+  {
+   "id": "wikitext2_test-444-0",
+   "nll_sum": 844.2734375,
+   "n": 168
+  },
+  {
+   "id": "wikitext2_test-447-0",
+   "nll_sum": 46.47196960449219,
+   "n": 4
+  },
+  {
+   "id": "wikitext2_test-449-0",
+   "nll_sum": 368.013427734375,
+   "n": 74
+  },
+  {
+   "id": "wikitext2_test-450-0",
+   "nll_sum": 487.8871154785156,
+   "n": 101
+  },
+  {
+   "id": "wikitext2_test-452-0",
+   "nll_sum": 51.58846664428711,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-455-0",
+   "nll_sum": 177.0093536376953,
+   "n": 27
+  },
+  {
+   "id": "wikitext2_test-457-0",
+   "nll_sum": 856.5040283203125,
+   "n": 148
+  },
+  {
+   "id": "wikitext2_test-458-0",
+   "nll_sum": 949.6175537109375,
+   "n": 190
+  },
+  {
+   "id": "wikitext2_test-460-0",
+   "nll_sum": 132.05458068847656,
+   "n": 24
+  },
+  {
+   "id": "wikitext2_test-462-0",
+   "nll_sum": 939.406494140625,
+   "n": 204
+  },
+  {
+   "id": "wikitext2_test-463-0",
+   "nll_sum": 545.1580200195312,
+   "n": 125
+  },
+  {
+   "id": "wikitext2_test-464-0",
+   "nll_sum": 874.1990966796875,
+   "n": 187
+  },
+  {
+   "id": "wikitext2_test-466-0",
+   "nll_sum": 115.13034057617188,
+   "n": 17
+  },
+  {
+   "id": "wikitext2_test-468-0",
+   "nll_sum": 662.2268676757812,
+   "n": 131
+  },
+  {
+   "id": "wikitext2_test-470-0",
+   "nll_sum": 168.47457885742188,
+   "n": 28
+  },
+  {
+   "id": "wikitext2_test-472-0",
+   "nll_sum": 1192.56689453125,
+   "n": 244
+  },
+  {
+   "id": "wikitext2_test-473-0",
+   "nll_sum": 1461.9853515625,
+   "n": 381
+  },
+  {
+   "id": "wikitext2_test-474-0",
+   "nll_sum": 308.3364562988281,
+   "n": 84
+  },
+  {
+   "id": "wikitext2_test-475-0",
+   "nll_sum": 382.869873046875,
+   "n": 71
+  },
+  {
+   "id": "wikitext2_test-477-0",
+   "nll_sum": 57.738861083984375,
+   "n": 5
+  },
+  {
+   "id": "wikitext2_test-480-0",
+   "nll_sum": 87.61222839355469,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-482-0",
+   "nll_sum": 797.8218994140625,
+   "n": 159
+  },
+  {
+   "id": "wikitext2_test-483-0",
+   "nll_sum": 379.26953125,
+   "n": 72
+  },
+  {
+   "id": "wikitext2_test-485-0",
+   "nll_sum": 77.91226196289062,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-487-0",
+   "nll_sum": 844.7186279296875,
+   "n": 140
+  },
+  {
+   "id": "wikitext2_test-489-0",
+   "nll_sum": 62.071693420410156,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-491-0",
+   "nll_sum": 110.120361328125,
+   "n": 19
+  },
+  {
+   "id": "wikitext2_test-492-0",
+   "nll_sum": 118.84001922607422,
+   "n": 19
+  },
+  {
+   "id": "wikitext2_test-493-0",
+   "nll_sum": 100.6822280883789,
+   "n": 17
+  },
+  {
+   "id": "wikitext2_test-494-0",
+   "nll_sum": 104.33866882324219,
+   "n": 19
+  },
+  {
+   "id": "wikitext2_test-496-0",
+   "nll_sum": 84.08733367919922,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-498-0",
+   "nll_sum": 97.03182220458984,
+   "n": 21
+  },
+  {
+   "id": "wikitext2_test-499-0",
+   "nll_sum": 136.3020782470703,
+   "n": 24
+  },
+  {
+   "id": "wikitext2_test-500-0",
+   "nll_sum": 137.19216918945312,
+   "n": 26
+  },
+  {
+   "id": "wikitext2_test-501-0",
+   "nll_sum": 111.0287094116211,
+   "n": 25
+  },
+  {
+   "id": "wikitext2_test-502-0",
+   "nll_sum": 141.11940002441406,
+   "n": 31
+  },
+  {
+   "id": "wikitext2_test-503-0",
+   "nll_sum": 106.1364974975586,
+   "n": 21
+  },
+  {
+   "id": "wikitext2_test-504-0",
+   "nll_sum": 91.68026733398438,
+   "n": 18
+  },
+  {
+   "id": "wikitext2_test-505-0",
+   "nll_sum": 111.3167724609375,
+   "n": 22
+  },
+  {
+   "id": "wikitext2_test-506-0",
+   "nll_sum": 76.73979949951172,
+   "n": 12
+  },
+  {
+   "id": "wikitext2_test-507-0",
+   "nll_sum": 133.15286254882812,
+   "n": 23
+  },
+  {
+   "id": "wikitext2_test-508-0",
+   "nll_sum": 88.91463470458984,
+   "n": 19
+  },
+  {
+   "id": "wikitext2_test-509-0",
+   "nll_sum": 124.7950439453125,
+   "n": 25
+  },
+  {
+   "id": "wikitext2_test-511-0",
+   "nll_sum": 78.8404312133789,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-514-0",
+   "nll_sum": 57.03470993041992,
+   "n": 6
+  },
+  {
+   "id": "wikitext2_test-516-0",
+   "nll_sum": 22.40468978881836,
+   "n": 2
+  },
+  {
+   "id": "wikitext2_test-517-0",
+   "nll_sum": 54.726722717285156,
+   "n": 11
+  },
+  {
+   "id": "wikitext2_test-518-0",
+   "nll_sum": 47.27949523925781,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-519-0",
+   "nll_sum": 42.413002014160156,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-520-0",
+   "nll_sum": 45.93703079223633,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-521-0",
+   "nll_sum": 62.45622634887695,
+   "n": 11
+  },
+  {
+   "id": "wikitext2_test-522-0",
+   "nll_sum": 74.61753845214844,
+   "n": 12
+  },
+  {
+   "id": "wikitext2_test-523-0",
+   "nll_sum": 45.43450164794922,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-524-0",
+   "nll_sum": 57.77703094482422,
+   "n": 11
+  },
+  {
+   "id": "wikitext2_test-525-0",
+   "nll_sum": 37.627235412597656,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-526-0",
+   "nll_sum": 42.41185760498047,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-527-0",
+   "nll_sum": 44.211578369140625,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-530-0",
+   "nll_sum": 56.74741744995117,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-532-0",
+   "nll_sum": 889.5610961914062,
+   "n": 241
+  },
+  {
+   "id": "wikitext2_test-533-0",
+   "nll_sum": 702.5140380859375,
+   "n": 146
+  },
+  {
+   "id": "wikitext2_test-534-0",
+   "nll_sum": 484.69970703125,
+   "n": 111
+  },
+  {
+   "id": "wikitext2_test-536-0",
+   "nll_sum": 73.10687255859375,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-538-0",
+   "nll_sum": 491.70672607421875,
+   "n": 114
+  },
+  {
+   "id": "wikitext2_test-540-0",
+   "nll_sum": 87.38165283203125,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-542-0",
+   "nll_sum": 351.7271728515625,
+   "n": 95
+  },
+  {
+   "id": "wikitext2_test-543-0",
+   "nll_sum": 694.0437622070312,
+   "n": 162
+  },
+  {
+   "id": "wikitext2_test-544-0",
+   "nll_sum": 438.43817138671875,
+   "n": 97
+  },
+  {
+   "id": "wikitext2_test-546-0",
+   "nll_sum": 82.24221801757812,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-548-0",
+   "nll_sum": 1293.6123046875,
+   "n": 278
+  },
+  {
+   "id": "wikitext2_test-550-0",
+   "nll_sum": 84.83598327636719,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-552-0",
+   "nll_sum": 688.0272827148438,
+   "n": 138
+  },
+  {
+   "id": "wikitext2_test-553-0",
+   "nll_sum": 858.8905029296875,
+   "n": 167
+  },
+  {
+   "id": "wikitext2_test-554-0",
+   "nll_sum": 774.09765625,
+   "n": 166
+  },
+  {
+   "id": "wikitext2_test-555-0",
+   "nll_sum": 469.818359375,
+   "n": 97
+  },
+  {
+   "id": "wikitext2_test-557-0",
+   "nll_sum": 103.822021484375,
+   "n": 11
+  },
+  {
+   "id": "wikitext2_test-559-0",
+   "nll_sum": 343.6719970703125,
+   "n": 73
+  },
+  {
+   "id": "wikitext2_test-560-0",
+   "nll_sum": 754.2720947265625,
+   "n": 153
+  },
+  {
+   "id": "wikitext2_test-561-0",
+   "nll_sum": 1596.142822265625,
+   "n": 325
+  },
+  {
+   "id": "wikitext2_test-562-0",
+   "nll_sum": 643.0385131835938,
+   "n": 136
+  },
+  {
+   "id": "wikitext2_test-564-0",
+   "nll_sum": 151.4510498046875,
+   "n": 19
+  },
+  {
+   "id": "wikitext2_test-566-0",
+   "nll_sum": 586.3101196289062,
+   "n": 134
+  },
+  {
+   "id": "wikitext2_test-567-0",
+   "nll_sum": 908.9276733398438,
+   "n": 199
+  },
+  {
+   "id": "wikitext2_test-568-0",
+   "nll_sum": 518.0904541015625,
+   "n": 106
+  },
+  {
+   "id": "wikitext2_test-569-0",
+   "nll_sum": 671.2965698242188,
+   "n": 135
+  },
+  {
+   "id": "wikitext2_test-570-0",
+   "nll_sum": 770.4022827148438,
+   "n": 149
+  },
+  {
+   "id": "wikitext2_test-571-0",
+   "nll_sum": 722.9202880859375,
+   "n": 139
+  },
+  {
+   "id": "wikitext2_test-572-0",
+   "nll_sum": 1078.495361328125,
+   "n": 193
+  },
+  {
+   "id": "wikitext2_test-573-0",
+   "nll_sum": 572.302001953125,
+   "n": 104
+  },
+  {
+   "id": "wikitext2_test-575-0",
+   "nll_sum": 125.49020385742188,
+   "n": 12
+  },
+  {
+   "id": "wikitext2_test-577-0",
+   "nll_sum": 371.1651611328125,
+   "n": 80
+  },
+  {
+   "id": "wikitext2_test-578-0",
+   "nll_sum": 470.61041259765625,
+   "n": 96
+  },
+  {
+   "id": "wikitext2_test-579-0",
+   "nll_sum": 581.8494262695312,
+   "n": 106
+  },
+  {
+   "id": "wikitext2_test-580-0",
+   "nll_sum": 512.273681640625,
+   "n": 84
+  },
+  {
+   "id": "wikitext2_test-581-0",
+   "nll_sum": 290.2196350097656,
+   "n": 55
+  },
+  {
+   "id": "wikitext2_test-583-0",
+   "nll_sum": 75.34176635742188,
+   "n": 8
+  },
+  {
+   "id": "wikitext2_test-585-0",
+   "nll_sum": 618.6140747070312,
+   "n": 118
+  },
+  {
+   "id": "wikitext2_test-587-0",
+   "nll_sum": 92.12324523925781,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-589-0",
+   "nll_sum": 307.39105224609375,
+   "n": 74
+  },
+  {
+   "id": "wikitext2_test-590-0",
+   "nll_sum": 660.321044921875,
+   "n": 114
+  },
+  {
+   "id": "wikitext2_test-591-0",
+   "nll_sum": 598.7974243164062,
+   "n": 127
+  },
+  {
+   "id": "wikitext2_test-592-0",
+   "nll_sum": 209.01370239257812,
+   "n": 38
+  },
+  {
+   "id": "wikitext2_test-594-0",
+   "nll_sum": 104.53425598144531,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-596-0",
+   "nll_sum": 430.397705078125,
+   "n": 79
+  },
+  {
+   "id": "wikitext2_test-597-0",
+   "nll_sum": 537.15673828125,
+   "n": 98
+  },
+  {
+   "id": "wikitext2_test-598-0",
+   "nll_sum": 509.3235778808594,
+   "n": 97
+  },
+  {
+   "id": "wikitext2_test-599-0",
+   "nll_sum": 968.6409912109375,
+   "n": 204
+  },
+  {
+   "id": "wikitext2_test-600-0",
+   "nll_sum": 736.1622924804688,
+   "n": 180
+  },
+  {
+   "id": "wikitext2_test-601-0",
+   "nll_sum": 390.697265625,
+   "n": 82
+  },
+  {
+   "id": "wikitext2_test-602-0",
+   "nll_sum": 1043.901123046875,
+   "n": 222
+  },
+  {
+   "id": "wikitext2_test-603-0",
+   "nll_sum": 396.68206787109375,
+   "n": 73
+  },
+  {
+   "id": "wikitext2_test-604-0",
+   "nll_sum": 1811.7025146484375,
+   "n": 370
+  },
+  {
+   "id": "wikitext2_test-605-0",
+   "nll_sum": 715.2189331054688,
+   "n": 138
+  },
+  {
+   "id": "wikitext2_test-606-0",
+   "nll_sum": 572.5960693359375,
+   "n": 123
+  },
+  {
+   "id": "wikitext2_test-607-0",
+   "nll_sum": 386.46173095703125,
+   "n": 66
+  },
+  {
+   "id": "wikitext2_test-609-0",
+   "nll_sum": 101.55226135253906,
+   "n": 11
+  },
+  {
+   "id": "wikitext2_test-612-0",
+   "nll_sum": 122.37783813476562,
+   "n": 13
+  },
+  {
+   "id": "wikitext2_test-614-0",
+   "nll_sum": 474.83526611328125,
+   "n": 96
+  },
+  {
+   "id": "wikitext2_test-615-0",
+   "nll_sum": 349.46380615234375,
+   "n": 81
+  },
+  {
+   "id": "wikitext2_test-616-0",
+   "nll_sum": 548.5787353515625,
+   "n": 100
+  },
+  {
+   "id": "wikitext2_test-618-0",
+   "nll_sum": 155.18215942382812,
+   "n": 16
+  },
+  {
+   "id": "wikitext2_test-620-0",
+   "nll_sum": 464.816650390625,
+   "n": 96
+  },
+  {
+   "id": "wikitext2_test-621-0",
+   "nll_sum": 627.0227661132812,
+   "n": 134
+  },
+  {
+   "id": "wikitext2_test-622-0",
+   "nll_sum": 2002.232666015625,
+   "n": 429
+  },
+  {
+   "id": "wikitext2_test-623-0",
+   "nll_sum": 732.9258422851562,
+   "n": 147
+  },
+  {
+   "id": "wikitext2_test-625-0",
+   "nll_sum": 92.27735900878906,
+   "n": 9
+  },
+  {
+   "id": "wikitext2_test-627-0",
+   "nll_sum": 1002.2777099609375,
+   "n": 200
+  },
+  {
+   "id": "wikitext2_test-628-0",
+   "nll_sum": 771.4282836914062,
+   "n": 165
+  },
+  {
+   "id": "wikitext2_test-630-0",
+   "nll_sum": 73.60926818847656,
+   "n": 7
+  },
+  {
+   "id": "wikitext2_test-632-0",
+   "nll_sum": 228.1236114501953,
+   "n": 47
+  },
+  {
+   "id": "wikitext2_test-634-0",
+   "nll_sum": 118.25393676757812,
+   "n": 14
+  },
+  {
+   "id": "wikitext2_test-636-0",
+   "nll_sum": 319.55322265625,
+   "n": 52
+  },
+  {
+   "id": "wikitext2_test-637-0",
+   "nll_sum": 457.5394287109375,
+   "n": 118
+  },
+  {
+   "id": "wikitext2_test-638-0",
+   "nll_sum": 1013.5740966796875,
+   "n": 215
+  },
+  {
+   "id": "wikitext2_test-639-0",
+   "nll_sum": 748.3169555664062,
+   "n": 139
+  },
+  {
+   "id": "wikitext2_test-640-0",
+   "nll_sum": 423.5273742675781,
+   "n": 94
+  },
+  {
+   "id": "wikitext2_test-641-0",
+   "nll_sum": 515.881103515625,
+   "n": 103
+  },
+  {
+   "id": "wikitext2_test-643-0",
+   "nll_sum": 102.05317687988281,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-645-0",
+   "nll_sum": 567.1940307617188,
+   "n": 105
+  },
+  {
+   "id": "wikitext2_test-646-0",
+   "nll_sum": 677.8870239257812,
+   "n": 147
+  },
+  {
+   "id": "wikitext2_test-647-0",
+   "nll_sum": 482.26141357421875,
+   "n": 105
+  },
+  {
+   "id": "wikitext2_test-648-0",
+   "nll_sum": 858.5902099609375,
+   "n": 187
+  },
+  {
+   "id": "wikitext2_test-649-0",
+   "nll_sum": 377.3907470703125,
+   "n": 92
+  },
+  {
+   "id": "wikitext2_test-650-0",
+   "nll_sum": 847.15380859375,
+   "n": 155
+  },
+  {
+   "id": "wikitext2_test-652-0",
+   "nll_sum": 91.70420837402344,
+   "n": 10
+  },
+  {
+   "id": "wikitext2_test-654-0",
+   "nll_sum": 691.447509765625,
+   "n": 119
+  },
+  {
+   "id": "wikitext2_test-655-0",
+   "nll_sum": 862.628173828125,
+   "n": 188
+  },
+  {
+   "id": "wikitext2_test-656-0",
+   "nll_sum": 872.8829345703125,
+   "n": 195
+  },
+  {
+   "id": "wikitext2_test-657-0",
+   "nll_sum": 289.502685546875,
+   "n": 61
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " Paris, and the capital of Germany is Berlin. Which of the following statements is true?\nA. The capital of France is Berlin.\nB. The capital of"
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " his theory of relativity. Einstein's theory of relativity is a theory of relativity that Einstein developed in the early 20th century. It is"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n -"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " red, green, and blue. These three primary colors are the colors that are used to create all other colors. The primary colors are red, green, and"
+ }
+]

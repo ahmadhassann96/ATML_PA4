@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " Paris, which is located in the north of the country. The capital of France is Paris, which is located in the north of the country. The capital of"
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " his theory of special relativity, which revolutionized our understanding of space and time. However, the theory of general relativity, which extends special relativity to"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n -"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " red, green, and blue. The three secondary colors are yellow, orange, and purple. The primary colors are the colors that cannot be made by mixing other"
+ }
+]

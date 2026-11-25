@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " Paris, and the capital of France is also the capital of which country?\nA. United Kingdom\nB. United States\nC. Germany\nD. Italy"
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " his theory of special relativity, which states that the speed of light is constant and independent of the observer's motion. This theory was later confirmed by the Mich"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    if n < 0:\n        raise ValueError(\"n must be positive\")\n    if n in (0, 1):\n        return n\n    return"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " red, blue, and yellow. The primary colors are red, blue, and yellow. The primary colors are red, blue, and yellow. The primary colors"
+ }
+]

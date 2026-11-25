@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " Paris, but the French capital is the city of Paris. The city of Paris is a great place to visit. It is a beautiful city. It is a"
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " his general theory of relativity, which was the first theory to unify the concepts of space and time. In 1915, he published his general"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    a, b = 0, 1\n    for i in range(n):\n        a, b = b, a + b\n    return a"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " red, green, and blue. These primary colors are the colors that can be used to create all other colors. The primary colors are also known as the additive"
+ }
+]

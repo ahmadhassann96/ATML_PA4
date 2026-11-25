@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " 1,300 km (km) long. The distance between London and Paris is 1,600 km (km) . The distance"
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " his theory of general relativity. In 1915, he published his theory of general relativity. In 1921, he published"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n -"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " red, blue, and yellow. The primary colors are used in the field of colorimetry, which is a field of science that deals with the mixing of"
+ }
+]

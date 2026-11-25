@@ -106,5 +106,8 @@ def measure_latency(model, prefill_lens=(512, 2048), decode_prompt: int = 512, d
 
 
 def _summ(times):
+    med = statistics.median(times)
     return {"mean": statistics.mean(times), "std": statistics.stdev(times) if len(times) > 1 else 0.0,
-            "median": statistics.median(times), "all": times}
+            "median": med, "min": min(times), "max": max(times), "all": times,
+            # a repetition far above the median indicates an external stall (e.g. system sleep)
+            "n_outliers_gt_2x_median": sum(t > 2 * med for t in times)}

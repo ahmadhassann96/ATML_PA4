@@ -234,21 +234,22 @@ def figures(R, rows, res: Path, out: Path):
         if not pts:
             continue
         xs = [p[0] for p in pts]
-        for ax, key in zip(axes, ("wt2_ppl", "c4_ppl", "hs_acc_norm")):
+        for ax, key in zip(axes, ("wt2_ppl", "c4_ppl", "d_hs_acc_norm_pp")):
             ax.plot(xs, [p[1][key] for p in pts], marker=mk, label=label)
     if "P2_24" in byname:
         r = byname["P2_24"]
-        for ax, key in zip(axes, ("wt2_ppl", "c4_ppl", "hs_acc_norm")):
+        for ax, key in zip(axes, ("wt2_ppl", "c4_ppl", "d_hs_acc_norm_pp")):
             ax.scatter([r["eligible_sparsity"]], [r[key]], marker="x", color="k", zorder=5, label="Wanda 2:4")
-    for ax, key, yl in zip(axes, ("wt2_ppl", "c4_ppl", "hs_acc_norm"),
-                           ("WikiText-2 PPL (log)", "C4-val PPL (log)", "HellaSwag acc_norm (%)")):
+    for ax, key, yl in zip(axes, ("wt2_ppl", "c4_ppl", "d_hs_acc_norm_pp"),
+                           ("WikiText-2 PPL (log)", "C4-val PPL (log)", "HellaSwag acc_norm vs FP16 (pp, paired)")):
         if base:
             ax.axhline(base[key], color="gray", ls="--", lw=1, label="FP16")
         ax.set_xlabel("eligible-weight sparsity")
         ax.set_ylabel(yl)
         if "ppl" in key:
             ax.set_yscale("log")
-    axes[2].text(0.02, 0.02, "n=2000 at 50%, n=512 otherwise", transform=axes[2].transAxes, fontsize=7)
+    axes[2].text(0.02, 0.02, "paired on the same IDs: n=2000 at 50%, n=512 otherwise",
+                 transform=axes[2].transAxes, fontsize=7)
     axes[0].legend(fontsize=7)
     fig.tight_layout()
     fig.savefig(out / "fig_pruning_tradeoff.png", dpi=160)
@@ -261,17 +262,19 @@ def figures(R, rows, res: Path, out: Path):
                      key=lambda t: t[0])
         if not pts:
             continue
-        for ax, key in zip(axes, ("wt2_ppl", "c4_ppl", "hs_acc_norm")):
+        for ax, key in zip(axes, ("wt2_ppl", "c4_ppl", "d_hs_acc_norm_pp")):
             ax.plot([p[0] / 2 ** 20 for p in pts], [p[1][key] for p in pts], marker=mk, label=label)
-    for ax, key, yl in zip(axes, ("wt2_ppl", "c4_ppl", "hs_acc_norm"),
-                           ("WikiText-2 PPL (log)", "C4-val PPL (log)", "HellaSwag acc_norm (%)")):
+    for ax, key, yl in zip(axes, ("wt2_ppl", "c4_ppl", "d_hs_acc_norm_pp"),
+                           ("WikiText-2 PPL (log)", "C4-val PPL (log)", "HellaSwag acc_norm vs FP16 (pp, paired)")):
         if base:
             ax.scatter([base["total_bytes"] / 2 ** 20], [base[key]], color="gray", marker="*", s=80, label="FP16")
-        ax.set_xlabel("total serialized model size (MiB, incl. metadata + FP16 non-eligible)")
+        ax.set_xlabel("total serialized size (MiB)")
         ax.set_ylabel(yl)
         if "ppl" in key:
             ax.set_yscale("log")
     axes[0].legend(fontsize=7)
+    axes[2].text(0.02, 0.02, "paired on the same IDs: n=2000 at INT4/INT3, n=512 at INT8;\n"
+                 "size includes metadata and FP16 non-eligible params", transform=axes[2].transAxes, fontsize=7)
     fig.tight_layout()
     fig.savefig(out / "fig_quant_tradeoff.png", dpi=160)
     plt.close(fig)

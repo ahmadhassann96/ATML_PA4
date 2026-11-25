@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " a very important, and the most important. The most important, the most important, the most important, the most important, the most important, the most important"
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " the following: The following: The following: The following: The following: The following: The following: The following: The following: The following: The following"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    \"\"\"Return the n-th Fibonacci number.\"\"\"\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n    \"\"\"Return the n"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " the following:\nThe following is the following:\nThe following is the following:\nThe following is the following:\nThe following is the following:\nThe following is the following"
+ }
+]

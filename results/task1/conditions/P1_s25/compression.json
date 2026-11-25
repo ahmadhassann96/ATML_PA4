@@ -1,0 +1,1551 @@
+{
+ "seconds": 53.430327099999886,
+ "method": "magnitude",
+ "structure": "unstructured",
+ "propagate": "compressed",
+ "calibration_tokens": 65536,
+ "layers": [
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0006280140849413675,
+     "abs_output_error": 1347058.5
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01513597875606541,
+     "abs_output_error": 300141.3125
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008250001953182557,
+     "abs_output_error": 16202.5263671875
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008575902905568379,
+     "abs_output_error": 82488.1796875
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0026607414729633264,
+     "abs_output_error": 715654.3125
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008381031484298513,
+     "abs_output_error": 643068.5
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007391905572752119,
+     "abs_output_error": 83242.421875
+    }
+   },
+   "block_rel_error": 0.019062325432063584,
+   "layer": 0
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.003950193995074285,
+     "abs_output_error": 194662.96875
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0034519550180186834,
+     "abs_output_error": 58503.609375
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007847279948841327,
+     "abs_output_error": 15062.99609375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0340609519849671,
+     "abs_output_error": 148561.40625
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0009871703357956449,
+     "abs_output_error": 22869614.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012744705637310621,
+     "abs_output_error": 39266372.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.019112886330373096,
+     "abs_output_error": 62830116.0
+    }
+   },
+   "block_rel_error": 0.019462187477162333,
+   "layer": 1
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00556429946651698,
+     "abs_output_error": 505711.3125
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004808090330239808,
+     "abs_output_error": 116661.484375
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013279294635473537,
+     "abs_output_error": 64054.921875
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007952535465636297,
+     "abs_output_error": 30707.890625
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0009200509887922495,
+     "abs_output_error": 14345476.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.03440676379552453,
+     "abs_output_error": 20848484.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006198234679031786,
+     "abs_output_error": 7307525.5
+    }
+   },
+   "block_rel_error": 0.0009159950675072975,
+   "layer": 2
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.005669418123046436,
+     "abs_output_error": 695775.9375
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004764573234731908,
+     "abs_output_error": 148756.265625
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.021810538253211303,
+     "abs_output_error": 110516.265625
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007635884663873816,
+     "abs_output_error": 34332.79296875
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0010620366969164745,
+     "abs_output_error": 10486150.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.03467209293045751,
+     "abs_output_error": 11455624.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01667664905189633,
+     "abs_output_error": 330091.1875
+    }
+   },
+   "block_rel_error": 0.000120262384090121,
+   "layer": 3
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00677393832281334,
+     "abs_output_error": 842990.9375
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0062922992206382675,
+     "abs_output_error": 168661.921875
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.018518083222474623,
+     "abs_output_error": 124940.609375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007701969292182483,
+     "abs_output_error": 41529.7578125
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0014103122148751985,
+     "abs_output_error": 6171397.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.02303244475529996,
+     "abs_output_error": 5863218.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.010191315430130455,
+     "abs_output_error": 210483.03125
+    }
+   },
+   "block_rel_error": 9.499758429681177e-05,
+   "layer": 4
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0064716267481563505,
+     "abs_output_error": 860553.125
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00491520259947015,
+     "abs_output_error": 132351.03125
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.015896215930714545,
+     "abs_output_error": 130377.25
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012019991578979192,
+     "abs_output_error": 76336.25
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0010304547233083929,
+     "abs_output_error": 11085048.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.027574796938429673,
+     "abs_output_error": 14262195.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.011889701274098417,
+     "abs_output_error": 235224.328125
+    }
+   },
+   "block_rel_error": 8.844146617611226e-05,
+   "layer": 5
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0051254811479587055,
+     "abs_output_error": 940572.125
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004980976922052962,
+     "abs_output_error": 169057.265625
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.02385527934584619,
+     "abs_output_error": 132143.21875
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006710633903901762,
+     "abs_output_error": 35573.85546875
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0027282011802308996,
+     "abs_output_error": 2492174.5
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01496552870038121,
+     "abs_output_error": 2768913.5
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006995528009456644,
+     "abs_output_error": 151642.3125
+    }
+   },
+   "block_rel_error": 6.8062420054021e-05,
+   "layer": 6
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008375001586897706,
+     "abs_output_error": 741501.9375
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.005292052100030944,
+     "abs_output_error": 122931.046875
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.021796894921296522,
+     "abs_output_error": 127750.609375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.009161480886388945,
+     "abs_output_error": 63229.4765625
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.003304336631631099,
+     "abs_output_error": 1948547.75
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013594159773664398,
+     "abs_output_error": 2375647.5
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006722606253407693,
+     "abs_output_error": 141299.90625
+    }
+   },
+   "block_rel_error": 7.562446164633248e-05,
+   "layer": 7
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008195106845602386,
+     "abs_output_error": 941034.875
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004009158991920118,
+     "abs_output_error": 134666.046875
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.016081681937065728,
+     "abs_output_error": 126829.9375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.009807059107576966,
+     "abs_output_error": 68209.390625
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0028335508036697295,
+     "abs_output_error": 2040825.75
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.014512943304338801,
+     "abs_output_error": 2514823.25
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006299704893880512,
+     "abs_output_error": 131019.296875
+    }
+   },
+   "block_rel_error": 6.869320230640137e-05,
+   "layer": 8
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.011749472353221426,
+     "abs_output_error": 1059073.375
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006127562153674875,
+     "abs_output_error": 176851.296875
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.014073359018241697,
+     "abs_output_error": 104130.078125
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.009754350177166346,
+     "abs_output_error": 57080.9453125
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0032336478771538813,
+     "abs_output_error": 1785792.75
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013630890779235214,
+     "abs_output_error": 2268380.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0063826303884373225,
+     "abs_output_error": 116258.859375
+    }
+   },
+   "block_rel_error": 6.048036447984803e-05,
+   "layer": 9
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008204567103718589,
+     "abs_output_error": 770669.625
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.003426786091577801,
+     "abs_output_error": 102860.234375
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0124177461619374,
+     "abs_output_error": 108693.140625
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.014433155906707355,
+     "abs_output_error": 104393.515625
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0031091320676359525,
+     "abs_output_error": 1799652.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013768085891008702,
+     "abs_output_error": 2229033.5
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00633450114852242,
+     "abs_output_error": 104013.953125
+    }
+   },
+   "block_rel_error": 6.252362245232835e-05,
+   "layer": 10
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.010908545872654976,
+     "abs_output_error": 1049261.0
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00501417949334616,
+     "abs_output_error": 164936.109375
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.016256953145491887,
+     "abs_output_error": 134433.28125
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.010183891082817614,
+     "abs_output_error": 118399.4453125
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00241247596560126,
+     "abs_output_error": 1882792.125
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.014234091104523366,
+     "abs_output_error": 2298900.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006632149983749565,
+     "abs_output_error": 103724.046875
+    }
+   },
+   "block_rel_error": 7.200466324795741e-05,
+   "layer": 11
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.009906707524711383,
+     "abs_output_error": 896741.375
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00493064818799394,
+     "abs_output_error": 136530.0625
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.011602942207270418,
+     "abs_output_error": 108382.8046875
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012604450792975673,
+     "abs_output_error": 73909.171875
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.002849380938152612,
+     "abs_output_error": 1606207.25
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013314537686222358,
+     "abs_output_error": 1968770.625
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006668330439359994,
+     "abs_output_error": 95452.015625
+    }
+   },
+   "block_rel_error": 5.332905614532576e-05,
+   "layer": 12
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01000500203351379,
+     "abs_output_error": 755720.625
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004480152005883923,
+     "abs_output_error": 121876.34375
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.011277547300594935,
+     "abs_output_error": 87068.484375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.009756303482123066,
+     "abs_output_error": 105551.515625
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.003316295693497811,
+     "abs_output_error": 1483261.375
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012770046641258945,
+     "abs_output_error": 1812487.25
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007018854982716137,
+     "abs_output_error": 83598.296875
+    }
+   },
+   "block_rel_error": 5.548920572521176e-05,
+   "layer": 13
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.009863822712279239,
+     "abs_output_error": 1124701.0
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.005723355464314706,
+     "abs_output_error": 205679.515625
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.015138010713663682,
+     "abs_output_error": 150450.890625
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.014254753758149745,
+     "abs_output_error": 60680.8046875
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0032470519403518723,
+     "abs_output_error": 1432128.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012947328972626895,
+     "abs_output_error": 1823322.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.005683443780356593,
+     "abs_output_error": 75516.28125
+    }
+   },
+   "block_rel_error": 5.0442010262395496e-05,
+   "layer": 14
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0015794598967283835,
+     "abs_output_error": 858801.625
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004154104241418933,
+     "abs_output_error": 110842.21875
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.014611204537320044,
+     "abs_output_error": 111629.84375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01607770990797334,
+     "abs_output_error": 115587.0859375
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0031569526840753786,
+     "abs_output_error": 1454630.25
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.014187513245639174,
+     "abs_output_error": 1885150.5
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006823752492395975,
+     "abs_output_error": 82716.640625
+    }
+   },
+   "block_rel_error": 5.863622067513828e-05,
+   "layer": 15
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012019502190675426,
+     "abs_output_error": 1031295.5
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00393585908405488,
+     "abs_output_error": 121902.75
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.015611325896941681,
+     "abs_output_error": 142405.609375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.015654291720557646,
+     "abs_output_error": 94121.8125
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0036643323100309134,
+     "abs_output_error": 1726141.25
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01582348950364459,
+     "abs_output_error": 2274079.25
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.006991594297345543,
+     "abs_output_error": 92157.8125
+    }
+   },
+   "block_rel_error": 5.9337330851859315e-05,
+   "layer": 16
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008979593740370755,
+     "abs_output_error": 819230.75
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004296504554319621,
+     "abs_output_error": 82990.5859375
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013851542054603766,
+     "abs_output_error": 177327.59375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.010038282256689972,
+     "abs_output_error": 76975.8671875
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0035929543935601434,
+     "abs_output_error": 1910062.5
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.015573111710518605,
+     "abs_output_error": 2597530.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007728846154773625,
+     "abs_output_error": 144229.265625
+    }
+   },
+   "block_rel_error": 7.495494208213095e-05,
+   "layer": 17
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012071674353031137,
+     "abs_output_error": 990167.5
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0056057202925914595,
+     "abs_output_error": 135990.390625
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.014889422679778438,
+     "abs_output_error": 160779.5
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013234757998676409,
+     "abs_output_error": 155786.46875
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00376622774752731,
+     "abs_output_error": 2013139.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01378086919582622,
+     "abs_output_error": 2709460.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008126502759677214,
+     "abs_output_error": 190500.4375
+    }
+   },
+   "block_rel_error": 0.00010225717123550591,
+   "layer": 18
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.011648344157133856,
+     "abs_output_error": 1182347.375
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004688378469236921,
+     "abs_output_error": 116237.8984375
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013162660808819403,
+     "abs_output_error": 172674.734375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01129531735051774,
+     "abs_output_error": 130537.2265625
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0030775744964402227,
+     "abs_output_error": 2140217.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01332913820827511,
+     "abs_output_error": 3319296.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007322830065724786,
+     "abs_output_error": 339071.8125
+    }
+   },
+   "block_rel_error": 0.00014496605803345468,
+   "layer": 19
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01138269310487787,
+     "abs_output_error": 992582.3125
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004133328551009974,
+     "abs_output_error": 108022.21875
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01410957760870675,
+     "abs_output_error": 221105.546875
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008155104038836352,
+     "abs_output_error": 185275.15625
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00341045236521058,
+     "abs_output_error": 2332386.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012972774611665927,
+     "abs_output_error": 3428253.5
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008055400834700332,
+     "abs_output_error": 349755.0
+    }
+   },
+   "block_rel_error": 0.00014879861215452939,
+   "layer": 20
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012240492634424083,
+     "abs_output_error": 1148764.75
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004350217007033889,
+     "abs_output_error": 108852.3828125
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.020655663008404702,
+     "abs_output_error": 299698.34375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01181561361867617,
+     "abs_output_error": 463485.6875
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0029898005913327214,
+     "abs_output_error": 3370508.5
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.011950945785506659,
+     "abs_output_error": 4805299.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.008549191266407971,
+     "abs_output_error": 639231.375
+    }
+   },
+   "block_rel_error": 0.00027321747197692263,
+   "layer": 21
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01248341305271205,
+     "abs_output_error": 1057089.625
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004903724947619621,
+     "abs_output_error": 126912.6875
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.011555743134124857,
+     "abs_output_error": 191051.078125
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007847243166557114,
+     "abs_output_error": 159495.53125
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.002905011638140677,
+     "abs_output_error": 4142190.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012580132638067057,
+     "abs_output_error": 6097796.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.007759309889520856,
+     "abs_output_error": 871325.0
+    }
+   },
+   "block_rel_error": 0.0002725516416397818,
+   "layer": 22
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.016775817991646187,
+     "abs_output_error": 1697685.0
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.005274524974969829,
+     "abs_output_error": 146001.984375
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012662635723900516,
+     "abs_output_error": 309286.625
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.03912023026835061,
+     "abs_output_error": 1571167.5
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0027499300072604646,
+     "abs_output_error": 4460692.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01355521683691124,
+     "abs_output_error": 6957223.5
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00774885540525053,
+     "abs_output_error": 1101261.875
+    }
+   },
+   "block_rel_error": 0.0005378287852218752,
+   "layer": 23
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012862482488480964,
+     "abs_output_error": 1198655.875
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.005458475466353784,
+     "abs_output_error": 141305.890625
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00621116653675847,
+     "abs_output_error": 272305.09375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.026198897279041396,
+     "abs_output_error": 1236568.25
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.003218203646652264,
+     "abs_output_error": 4833608.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013065803980061226,
+     "abs_output_error": 7597494.5
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.009073463572975322,
+     "abs_output_error": 1663974.5
+    }
+   },
+   "block_rel_error": 0.0005454773043357101,
+   "layer": 24
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.01980421974466156,
+     "abs_output_error": 1527982.375
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004982123025657895,
+     "abs_output_error": 109228.125
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.00357466376037328,
+     "abs_output_error": 230935.71875
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.022390168648068073,
+     "abs_output_error": 1899844.5
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004237405213954531,
+     "abs_output_error": 5014250.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.011801726428491517,
+     "abs_output_error": 7534485.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.009478353157095463,
+     "abs_output_error": 2128575.0
+    }
+   },
+   "block_rel_error": 0.0007047364393771629,
+   "layer": 25
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.013683845174971974,
+     "abs_output_error": 1150377.875
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004713882076291506,
+     "abs_output_error": 96610.6171875
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004960449972012366,
+     "abs_output_error": 486976.9375
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0474958010775263,
+     "abs_output_error": 7067379.0
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.005141723932562847,
+     "abs_output_error": 5433325.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.010938316400184923,
+     "abs_output_error": 8025539.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.003034597646945826,
+     "abs_output_error": 15594096.0
+    }
+   },
+   "block_rel_error": 0.007959882303189753,
+   "layer": 26
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.012824440851015655,
+     "abs_output_error": 1145461.0
+    },
+    "k_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.003948903067162946,
+     "abs_output_error": 78880.5234375
+    },
+    "v_proj": {
+     "numel": 393216,
+     "nonzero": 294912,
+     "sparsity": 0.25,
+     "rel_output_error": 0.004898965871710366,
+     "abs_output_error": 503221.5
+    },
+    "o_proj": {
+     "numel": 2359296,
+     "nonzero": 1769472,
+     "sparsity": 0.25,
+     "rel_output_error": 0.028625199325288304,
+     "abs_output_error": 7800921.0
+    },
+    "gate_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0038726554752965756,
+     "abs_output_error": 11919348.0
+    },
+    "up_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.011416795925373119,
+     "abs_output_error": 17079024.0
+    },
+    "down_proj": {
+     "numel": 13762560,
+     "nonzero": 10321920,
+     "sparsity": 0.25,
+     "rel_output_error": 0.0067435957851714875,
+     "abs_output_error": 23385416.0
+    }
+   },
+   "block_rel_error": 0.0142637794336956,
+   "layer": 27
+  }
+ ],
+ "target_sparsity": 0.25,
+ "masked_zeros": 327548928
+}

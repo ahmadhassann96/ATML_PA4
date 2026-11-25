@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " 148.5. The average of the 30000000000000000000"
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " his theory of relativity. In 1915, he was offered a professorship at the newly formed Prussian Ministry of the Central Exchequer"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    if not self < n:  # pragma: nocov\n        return\n    if self == n:\n        return\n    if self == n:\n"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " red, blue, and yellow. The rest of the colors are the secondary colors. The secondary colors are the same as the first three. The fourth color is"
+ }
+]

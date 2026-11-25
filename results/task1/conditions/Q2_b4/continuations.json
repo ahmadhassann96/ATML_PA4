@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " Paris. Paris is the largest city in France. It is also the capital of France. Paris is the capital of France because it is the capital of France."
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " his theory of special relativity, which revolutionized our understanding of space and time. The theory is based on the concept of spacetime, which is a four"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n -"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " red, green, and blue. These three colors are called the primary colors because they cannot be made by mixing other colors. The primary colors are the colors that"
+ }
+]

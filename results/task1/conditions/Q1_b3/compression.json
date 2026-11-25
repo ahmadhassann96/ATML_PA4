@@ -1,0 +1,1356 @@
+{
+ "seconds": 53.136929399999644,
+ "method": "rtn",
+ "group_size": 128,
+ "awq_alpha_grid": null,
+ "propagate": "dense (FP)",
+ "calibration_tokens": 65536,
+ "bits": {
+  "layers.0.q_proj": 3,
+  "layers.0.k_proj": 3,
+  "layers.0.v_proj": 3,
+  "layers.0.o_proj": 3,
+  "layers.0.gate_proj": 3,
+  "layers.0.up_proj": 3,
+  "layers.0.down_proj": 3,
+  "layers.1.q_proj": 3,
+  "layers.1.k_proj": 3,
+  "layers.1.v_proj": 3,
+  "layers.1.o_proj": 3,
+  "layers.1.gate_proj": 3,
+  "layers.1.up_proj": 3,
+  "layers.1.down_proj": 3,
+  "layers.2.q_proj": 3,
+  "layers.2.k_proj": 3,
+  "layers.2.v_proj": 3,
+  "layers.2.o_proj": 3,
+  "layers.2.gate_proj": 3,
+  "layers.2.up_proj": 3,
+  "layers.2.down_proj": 3,
+  "layers.3.q_proj": 3,
+  "layers.3.k_proj": 3,
+  "layers.3.v_proj": 3,
+  "layers.3.o_proj": 3,
+  "layers.3.gate_proj": 3,
+  "layers.3.up_proj": 3,
+  "layers.3.down_proj": 3,
+  "layers.4.q_proj": 3,
+  "layers.4.k_proj": 3,
+  "layers.4.v_proj": 3,
+  "layers.4.o_proj": 3,
+  "layers.4.gate_proj": 3,
+  "layers.4.up_proj": 3,
+  "layers.4.down_proj": 3,
+  "layers.5.q_proj": 3,
+  "layers.5.k_proj": 3,
+  "layers.5.v_proj": 3,
+  "layers.5.o_proj": 3,
+  "layers.5.gate_proj": 3,
+  "layers.5.up_proj": 3,
+  "layers.5.down_proj": 3,
+  "layers.6.q_proj": 3,
+  "layers.6.k_proj": 3,
+  "layers.6.v_proj": 3,
+  "layers.6.o_proj": 3,
+  "layers.6.gate_proj": 3,
+  "layers.6.up_proj": 3,
+  "layers.6.down_proj": 3,
+  "layers.7.q_proj": 3,
+  "layers.7.k_proj": 3,
+  "layers.7.v_proj": 3,
+  "layers.7.o_proj": 3,
+  "layers.7.gate_proj": 3,
+  "layers.7.up_proj": 3,
+  "layers.7.down_proj": 3,
+  "layers.8.q_proj": 3,
+  "layers.8.k_proj": 3,
+  "layers.8.v_proj": 3,
+  "layers.8.o_proj": 3,
+  "layers.8.gate_proj": 3,
+  "layers.8.up_proj": 3,
+  "layers.8.down_proj": 3,
+  "layers.9.q_proj": 3,
+  "layers.9.k_proj": 3,
+  "layers.9.v_proj": 3,
+  "layers.9.o_proj": 3,
+  "layers.9.gate_proj": 3,
+  "layers.9.up_proj": 3,
+  "layers.9.down_proj": 3,
+  "layers.10.q_proj": 3,
+  "layers.10.k_proj": 3,
+  "layers.10.v_proj": 3,
+  "layers.10.o_proj": 3,
+  "layers.10.gate_proj": 3,
+  "layers.10.up_proj": 3,
+  "layers.10.down_proj": 3,
+  "layers.11.q_proj": 3,
+  "layers.11.k_proj": 3,
+  "layers.11.v_proj": 3,
+  "layers.11.o_proj": 3,
+  "layers.11.gate_proj": 3,
+  "layers.11.up_proj": 3,
+  "layers.11.down_proj": 3,
+  "layers.12.q_proj": 3,
+  "layers.12.k_proj": 3,
+  "layers.12.v_proj": 3,
+  "layers.12.o_proj": 3,
+  "layers.12.gate_proj": 3,
+  "layers.12.up_proj": 3,
+  "layers.12.down_proj": 3,
+  "layers.13.q_proj": 3,
+  "layers.13.k_proj": 3,
+  "layers.13.v_proj": 3,
+  "layers.13.o_proj": 3,
+  "layers.13.gate_proj": 3,
+  "layers.13.up_proj": 3,
+  "layers.13.down_proj": 3,
+  "layers.14.q_proj": 3,
+  "layers.14.k_proj": 3,
+  "layers.14.v_proj": 3,
+  "layers.14.o_proj": 3,
+  "layers.14.gate_proj": 3,
+  "layers.14.up_proj": 3,
+  "layers.14.down_proj": 3,
+  "layers.15.q_proj": 3,
+  "layers.15.k_proj": 3,
+  "layers.15.v_proj": 3,
+  "layers.15.o_proj": 3,
+  "layers.15.gate_proj": 3,
+  "layers.15.up_proj": 3,
+  "layers.15.down_proj": 3,
+  "layers.16.q_proj": 3,
+  "layers.16.k_proj": 3,
+  "layers.16.v_proj": 3,
+  "layers.16.o_proj": 3,
+  "layers.16.gate_proj": 3,
+  "layers.16.up_proj": 3,
+  "layers.16.down_proj": 3,
+  "layers.17.q_proj": 3,
+  "layers.17.k_proj": 3,
+  "layers.17.v_proj": 3,
+  "layers.17.o_proj": 3,
+  "layers.17.gate_proj": 3,
+  "layers.17.up_proj": 3,
+  "layers.17.down_proj": 3,
+  "layers.18.q_proj": 3,
+  "layers.18.k_proj": 3,
+  "layers.18.v_proj": 3,
+  "layers.18.o_proj": 3,
+  "layers.18.gate_proj": 3,
+  "layers.18.up_proj": 3,
+  "layers.18.down_proj": 3,
+  "layers.19.q_proj": 3,
+  "layers.19.k_proj": 3,
+  "layers.19.v_proj": 3,
+  "layers.19.o_proj": 3,
+  "layers.19.gate_proj": 3,
+  "layers.19.up_proj": 3,
+  "layers.19.down_proj": 3,
+  "layers.20.q_proj": 3,
+  "layers.20.k_proj": 3,
+  "layers.20.v_proj": 3,
+  "layers.20.o_proj": 3,
+  "layers.20.gate_proj": 3,
+  "layers.20.up_proj": 3,
+  "layers.20.down_proj": 3,
+  "layers.21.q_proj": 3,
+  "layers.21.k_proj": 3,
+  "layers.21.v_proj": 3,
+  "layers.21.o_proj": 3,
+  "layers.21.gate_proj": 3,
+  "layers.21.up_proj": 3,
+  "layers.21.down_proj": 3,
+  "layers.22.q_proj": 3,
+  "layers.22.k_proj": 3,
+  "layers.22.v_proj": 3,
+  "layers.22.o_proj": 3,
+  "layers.22.gate_proj": 3,
+  "layers.22.up_proj": 3,
+  "layers.22.down_proj": 3,
+  "layers.23.q_proj": 3,
+  "layers.23.k_proj": 3,
+  "layers.23.v_proj": 3,
+  "layers.23.o_proj": 3,
+  "layers.23.gate_proj": 3,
+  "layers.23.up_proj": 3,
+  "layers.23.down_proj": 3,
+  "layers.24.q_proj": 3,
+  "layers.24.k_proj": 3,
+  "layers.24.v_proj": 3,
+  "layers.24.o_proj": 3,
+  "layers.24.gate_proj": 3,
+  "layers.24.up_proj": 3,
+  "layers.24.down_proj": 3,
+  "layers.25.q_proj": 3,
+  "layers.25.k_proj": 3,
+  "layers.25.v_proj": 3,
+  "layers.25.o_proj": 3,
+  "layers.25.gate_proj": 3,
+  "layers.25.up_proj": 3,
+  "layers.25.down_proj": 3,
+  "layers.26.q_proj": 3,
+  "layers.26.k_proj": 3,
+  "layers.26.v_proj": 3,
+  "layers.26.o_proj": 3,
+  "layers.26.gate_proj": 3,
+  "layers.26.up_proj": 3,
+  "layers.26.down_proj": 3,
+  "layers.27.q_proj": 3,
+  "layers.27.k_proj": 3,
+  "layers.27.v_proj": 3,
+  "layers.27.o_proj": 3,
+  "layers.27.gate_proj": 3,
+  "layers.27.up_proj": 3,
+  "layers.27.down_proj": 3
+ },
+ "layers": [
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.002985369580057023,
+     "abs_output_error": 6403467.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.051611928797568894,
+     "abs_output_error": 1023447.0
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0519824381281093,
+     "abs_output_error": 102090.5
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03595335144927536,
+     "abs_output_error": 345820.90625
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.016858142976116118,
+     "abs_output_error": 4534301.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.038850251482359224,
+     "abs_output_error": 2980942.5
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03788327966572935,
+     "abs_output_error": 426614.75
+    }
+   },
+   "block_rel_error": 0.0929978858344753,
+   "layer": 0
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.021685213588515495,
+     "abs_output_error": 1142185.875
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.018184551416137684,
+     "abs_output_error": 323901.375
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03789692138530474,
+     "abs_output_error": 72498.78125
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05620912703315531,
+     "abs_output_error": 246580.390625
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.008151135808362102,
+     "abs_output_error": 184480992.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03168212704646183,
+     "abs_output_error": 95887680.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02502506575222884,
+     "abs_output_error": 91119056.0
+    }
+   },
+   "block_rel_error": 0.026281910913221497,
+   "layer": 1
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.031352726535688935,
+     "abs_output_error": 3058771.75
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.025000038182219336,
+     "abs_output_error": 638387.125
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05264110657822843,
+     "abs_output_error": 260270.34375
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04337348632730662,
+     "abs_output_error": 128745.421875
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0078088684558343105,
+     "abs_output_error": 117732608.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.08827007068996102,
+     "abs_output_error": 53882808.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.007838278339345393,
+     "abs_output_error": 33894680.0
+    }
+   },
+   "block_rel_error": 0.002261872927307673,
+   "layer": 2
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02887053579304645,
+     "abs_output_error": 3403771.5
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02282178859822378,
+     "abs_output_error": 742458.875
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06355918848057689,
+     "abs_output_error": 343823.875
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.042724864730865696,
+     "abs_output_error": 207162.59375
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.007798108071384367,
+     "abs_output_error": 74708760.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.09426855176842475,
+     "abs_output_error": 31586538.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.060939934525681506,
+     "abs_output_error": 1323073.5
+    }
+   },
+   "block_rel_error": 0.00023444975408989493,
+   "layer": 3
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03370206077005546,
+     "abs_output_error": 3855756.25
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0291495102510922,
+     "abs_output_error": 771054.625
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.060203619587835204,
+     "abs_output_error": 410738.5625
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04510898362823397,
+     "abs_output_error": 226214.921875
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.009113091489564549,
+     "abs_output_error": 37464104.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07398315547843441,
+     "abs_output_error": 18525188.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05045733625303851,
+     "abs_output_error": 1103629.5
+    }
+   },
+   "block_rel_error": 0.00022165514995232044,
+   "layer": 4
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.033305371327711566,
+     "abs_output_error": 4139944.25
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.033486511268821156,
+     "abs_output_error": 861935.5
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06039242963160674,
+     "abs_output_error": 494390.09375
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06727093042151137,
+     "abs_output_error": 411905.625
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.007682103692018498,
+     "abs_output_error": 81980736.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.08573141959856129,
+     "abs_output_error": 44156504.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05038845987247812,
+     "abs_output_error": 1052309.875
+    }
+   },
+   "block_rel_error": 0.00022157531344983386,
+   "layer": 5
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02847659850455602,
+     "abs_output_error": 4997109.5
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03423578138315837,
+     "abs_output_error": 1107322.25
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.08246963895254773,
+     "abs_output_error": 466683.6875
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04839783232190905,
+     "abs_output_error": 252917.34375
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.016524769420714625,
+     "abs_output_error": 14436120.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06311306404271291,
+     "abs_output_error": 11671094.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.045104809759214,
+     "abs_output_error": 1024560.625
+    }
+   },
+   "block_rel_error": 0.0002015679626591852,
+   "layer": 6
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.032145151224065346,
+     "abs_output_error": 2742990.5
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02320843868165862,
+     "abs_output_error": 533093.9375
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06515391625674752,
+     "abs_output_error": 389027.0625
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05332383834809633,
+     "abs_output_error": 371168.46875
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.019341295951601504,
+     "abs_output_error": 11832100.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0610288364872843,
+     "abs_output_error": 10853214.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04574380808950008,
+     "abs_output_error": 1006407.875
+    }
+   },
+   "block_rel_error": 0.00021598136947309645,
+   "layer": 7
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04148471872263749,
+     "abs_output_error": 4660538.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0246766784843222,
+     "abs_output_error": 816371.25
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05399307848413433,
+     "abs_output_error": 428858.4375
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.058654884806061285,
+     "abs_output_error": 370000.9375
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0175809363578533,
+     "abs_output_error": 12144373.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06188966495426569,
+     "abs_output_error": 10802133.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.042862713765541675,
+     "abs_output_error": 904432.75
+    }
+   },
+   "block_rel_error": 0.00018193784710001095,
+   "layer": 8
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.044977691609539475,
+     "abs_output_error": 3868602.5
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.027064927913697606,
+     "abs_output_error": 793768.8125
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04855298579442302,
+     "abs_output_error": 379427.625
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05782988824314729,
+     "abs_output_error": 349113.28125
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.019677338077139155,
+     "abs_output_error": 10676770.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05840640302443629,
+     "abs_output_error": 10008610.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04375346263541075,
+     "abs_output_error": 826386.875
+    }
+   },
+   "block_rel_error": 0.0001797772672284438,
+   "layer": 9
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03808956994985628,
+     "abs_output_error": 3424799.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.023658393880726283,
+     "abs_output_error": 705731.6875
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0501806631708017,
+     "abs_output_error": 461634.0
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07347456369070615,
+     "abs_output_error": 570177.75
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.018398047253795253,
+     "abs_output_error": 10720591.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05856029759906559,
+     "abs_output_error": 9863726.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04489268032250485,
+     "abs_output_error": 782593.625
+    }
+   },
+   "block_rel_error": 0.00018383942178831837,
+   "layer": 10
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04167705559177475,
+     "abs_output_error": 3863249.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02192808592455372,
+     "abs_output_error": 730969.9375
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05389510062560717,
+     "abs_output_error": 464236.875
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.060092454657124705,
+     "abs_output_error": 680874.3125
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.014772244463657326,
+     "abs_output_error": 11502597.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.058567049381232916,
+     "abs_output_error": 9765884.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04418170551810865,
+     "abs_output_error": 715880.0625
+    }
+   },
+   "block_rel_error": 0.0001973779634589967,
+   "layer": 11
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.043844708710845476,
+     "abs_output_error": 4008690.5
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.031411434023525496,
+     "abs_output_error": 875148.9375
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04266571605262684,
+     "abs_output_error": 412086.5625
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07061941046567742,
+     "abs_output_error": 419108.6875
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.01819636857655755,
+     "abs_output_error": 10061199.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.057416882510020306,
+     "abs_output_error": 8817405.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.048160091016752477,
+     "abs_output_error": 693684.5625
+    }
+   },
+   "block_rel_error": 0.0001564263416690975,
+   "layer": 12
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04022459091090206,
+     "abs_output_error": 3004329.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.023021480321723662,
+     "abs_output_error": 637060.625
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.041955051247758,
+     "abs_output_error": 341318.25
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04856231994445691,
+     "abs_output_error": 539768.875
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.019866719662292733,
+     "abs_output_error": 8796260.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.055740134481749824,
+     "abs_output_error": 8176086.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04659169937172542,
+     "abs_output_error": 557803.0
+    }
+   },
+   "block_rel_error": 0.00014899301919500134,
+   "layer": 13
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.051583117625823224,
+     "abs_output_error": 5882391.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03002516653625201,
+     "abs_output_error": 944243.6875
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05342271896812879,
+     "abs_output_error": 547382.0
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.08021949750810525,
+     "abs_output_error": 336641.5625
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.019997917584462913,
+     "abs_output_error": 8770823.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05829484157525901,
+     "abs_output_error": 8519432.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04467310579290129,
+     "abs_output_error": 602771.0
+    }
+   },
+   "block_rel_error": 0.00014513659545682323,
+   "layer": 14
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.008653961714526757,
+     "abs_output_error": 4616479.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.024112056261326523,
+     "abs_output_error": 647531.875
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.051504305094935976,
+     "abs_output_error": 417878.53125
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.08328435084910613,
+     "abs_output_error": 614689.6875
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.020005145370830993,
+     "abs_output_error": 9190584.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05898136277206045,
+     "abs_output_error": 8323976.5
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.046843503614041604,
+     "abs_output_error": 594441.625
+    }
+   },
+   "block_rel_error": 0.00016097590340924685,
+   "layer": 15
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05063636452549041,
+     "abs_output_error": 4493925.5
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.025294869265105345,
+     "abs_output_error": 809910.5
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05404274194973951,
+     "abs_output_error": 538073.75
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.08657950941665093,
+     "abs_output_error": 585626.3125
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.022392259707532006,
+     "abs_output_error": 10638377.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06442926198712864,
+     "abs_output_error": 9947509.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.049697267537969166,
+     "abs_output_error": 705292.6875
+    }
+   },
+   "block_rel_error": 0.0001851097697535347,
+   "layer": 16
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04423137420750598,
+     "abs_output_error": 4001504.5
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.024939402805746434,
+     "abs_output_error": 480522.4375
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05414030791512442,
+     "abs_output_error": 702477.75
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05758681896746217,
+     "abs_output_error": 452553.90625
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02184515962037157,
+     "abs_output_error": 11816734.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06387800126846063,
+     "abs_output_error": 11280344.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05092458121582315,
+     "abs_output_error": 1013556.625
+    }
+   },
+   "block_rel_error": 0.00022747177395591084,
+   "layer": 17
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04973046307696756,
+     "abs_output_error": 4031591.75
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02776502069014122,
+     "abs_output_error": 679184.9375
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.053509527029041985,
+     "abs_output_error": 601102.75
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07091226581262525,
+     "abs_output_error": 821856.0
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.023558035337082343,
+     "abs_output_error": 12847776.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06065628383834326,
+     "abs_output_error": 12392664.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05371437770447063,
+     "abs_output_error": 1316309.5
+    }
+   },
+   "block_rel_error": 0.0003184832878273233,
+   "layer": 18
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05352602268938976,
+     "abs_output_error": 5335742.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02909179480458919,
+     "abs_output_error": 709696.3125
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07890241147835851,
+     "abs_output_error": 1042705.625
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07434704665921496,
+     "abs_output_error": 798573.375
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.021052558605125882,
+     "abs_output_error": 14758780.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05998367741738087,
+     "abs_output_error": 15213305.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.051345688967377005,
+     "abs_output_error": 2412050.0
+    }
+   },
+   "block_rel_error": 0.000490422344690348,
+   "layer": 19
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06578400777448046,
+     "abs_output_error": 5755736.5
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.026721289097208195,
+     "abs_output_error": 703722.25
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07757176866680815,
+     "abs_output_error": 1296062.75
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06145322698701847,
+     "abs_output_error": 1326873.25
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.022252600817176987,
+     "abs_output_error": 15302378.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05775695230742535,
+     "abs_output_error": 15699626.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05079129018301193,
+     "abs_output_error": 2285392.5
+    }
+   },
+   "block_rel_error": 0.0005337829616086961,
+   "layer": 20
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06390748956154142,
+     "abs_output_error": 5901418.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03005726704576452,
+     "abs_output_error": 729455.125
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.09584904260862014,
+     "abs_output_error": 1430480.25
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04255742475561653,
+     "abs_output_error": 1588175.0
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02033894351229962,
+     "abs_output_error": 22334024.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05476297746149393,
+     "abs_output_error": 22248752.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05059810826374718,
+     "abs_output_error": 4016466.5
+    }
+   },
+   "block_rel_error": 0.0008338477777330314,
+   "layer": 21
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06661192377576693,
+     "abs_output_error": 5548348.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.033352080990978854,
+     "abs_output_error": 850643.625
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.08692267276079557,
+     "abs_output_error": 1398112.25
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.051626942365828515,
+     "abs_output_error": 798701.375
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.01957334604733098,
+     "abs_output_error": 27918118.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05599953079123785,
+     "abs_output_error": 27467424.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04642079963331085,
+     "abs_output_error": 5416215.5
+    }
+   },
+   "block_rel_error": 0.0008970697653195518,
+   "layer": 22
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.08358049233682041,
+     "abs_output_error": 8198920.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03807259994138027,
+     "abs_output_error": 992672.0
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.08756910598909172,
+     "abs_output_error": 2049585.75
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07912099527935199,
+     "abs_output_error": 2582744.75
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.018438225168434318,
+     "abs_output_error": 29132240.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05762869509091807,
+     "abs_output_error": 29857012.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04351054639706236,
+     "abs_output_error": 6554176.0
+    }
+   },
+   "block_rel_error": 0.001226366426186894,
+   "layer": 23
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07485624330185219,
+     "abs_output_error": 6674106.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.03697299108872782,
+     "abs_output_error": 909289.5625
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06291126687642265,
+     "abs_output_error": 2611035.5
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05836352039108656,
+     "abs_output_error": 2441234.0
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.020386118110465538,
+     "abs_output_error": 29926216.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05442444918522181,
+     "abs_output_error": 31673152.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04341492486131007,
+     "abs_output_error": 8414530.0
+    }
+   },
+   "block_rel_error": 0.0014056008753774345,
+   "layer": 24
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.09308127747438331,
+     "abs_output_error": 6856492.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0382084912899008,
+     "abs_output_error": 765569.25
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0441785597938914,
+     "abs_output_error": 2631963.5
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06131650061878704,
+     "abs_output_error": 4520948.0
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.024776876187014043,
+     "abs_output_error": 28684896.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05165080055507598,
+     "abs_output_error": 32794718.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04479852046930894,
+     "abs_output_error": 10582490.0
+    }
+   },
+   "block_rel_error": 0.0019768505175001157,
+   "layer": 25
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07187497278072867,
+     "abs_output_error": 5809301.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.0386546440230811,
+     "abs_output_error": 719638.6875
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04083638849694733,
+     "abs_output_error": 3793905.0
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.07198316073527504,
+     "abs_output_error": 8976504.0
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.027401647894864187,
+     "abs_output_error": 28463136.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04714474846780395,
+     "abs_output_error": 34429232.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.007413367549926935,
+     "abs_output_error": 126335504.0
+    }
+   },
+   "block_rel_error": 0.03860921951475794,
+   "layer": 26
+  },
+  {
+   "proj": {
+    "q_proj": {
+     "bits": 3,
+     "rel_output_error": 0.06731270641193295,
+     "abs_output_error": 5540259.0
+    },
+    "k_proj": {
+     "bits": 3,
+     "rel_output_error": 0.034706927727994816,
+     "abs_output_error": 597315.25
+    },
+    "v_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04235952683414381,
+     "abs_output_error": 3818405.0
+    },
+    "o_proj": {
+     "bits": 3,
+     "rel_output_error": 0.05803208607078984,
+     "abs_output_error": 14799636.0
+    },
+    "gate_proj": {
+     "bits": 3,
+     "rel_output_error": 0.021001416236465804,
+     "abs_output_error": 60018432.0
+    },
+    "up_proj": {
+     "bits": 3,
+     "rel_output_error": 0.04109691961437963,
+     "abs_output_error": 58541840.0
+    },
+    "down_proj": {
+     "bits": 3,
+     "rel_output_error": 0.02517879728162823,
+     "abs_output_error": 93564256.0
+    }
+   },
+   "block_rel_error": 0.0270879324145627,
+   "layer": 27
+  }
+ ]
+}

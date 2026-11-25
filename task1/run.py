@@ -313,9 +313,62 @@ def run_q3(ctx: Ctx):
         evaluate_condition(ctx, name, comp, st)
 
 
+def rebuild_condition(ctx: Ctx, name: str) -> Dict:
+    """Re-apply a finished condition's compression exactly as recorded in its
+    compression.json, and check it reproduces the saved per-block calibration error."""
+    ctx.reset()
+    if name == "baseline":
+        return {"check": "baseline (no compression)"}
+    comp = load_json(ctx.cond_dir(name) / "compression.json")
+    if name.startswith("P"):
+        if name == "P2_24":
+            new = apply_pruning(ctx, "wanda", None, structure="2:4")
+        elif name.startswith("P3"):
+            new = apply_pruning(ctx, "wanda", comp["allocation"]["zeros"])
+        else:
+            method = "magnitude" if name.startswith("P1") else "wanda"
+            new = apply_pruning(ctx, method, uniform_zeros(ctx.numels, comp["target_sparsity"]))
+    else:
+        bits = {k: int(v) for k, v in comp["bits"].items()}
+        new = apply_quant(ctx, bits, awq=not name.startswith("Q1"))
+    old_err = [l["block_rel_error"] for l in comp["layers"]]
+    new_err = [l["block_rel_error"] for l in new["layers"]]
+    worst = max(abs(a - b) / max(abs(b), 1e-12) for a, b in zip(new_err, old_err))
+    assert worst < 1e-2, f"{name}: rebuilt model differs from the evaluated one (max rel diff {worst:.2e})"
+    return {"check": "per-block calibration error reproduced", "max_rel_diff_block_error": worst}
+
+
+def run_latency(ctx: Ctx, reps: int, warmup: int):
+    """Re-measure latency/peak memory for every finished condition in one session
+    (fixed inputs, more repetitions). Quality results are not touched; the original
+    measurement is kept in summary.json as latency_original."""
+    names = [p.parent.name for p in sorted((ctx.res / "conditions").glob("*/summary.json"))]
+    for name in names:
+        d = ctx.cond_dir(name)
+        if (d / "latency.json").exists() and not ctx.force:
+            continue
+        print(f"[latency] {name}: rebuilding", flush=True)
+        check = rebuild_condition(ctx, name)
+        lat = measure_latency(ctx.model, reps=reps, warmup=warmup)
+        lat["rebuild_check"] = check
+        save_json(lat, d / "latency.json")
+        s = load_json(d / "summary.json")
+        if "latency_original" not in s:
+            s["latency_original"] = s.get("latency")
+        s["latency"] = lat
+        s["latency_note"] = ("re-measured in a single dedicated session after all conditions finished; "
+                             "latency_original is the measurement taken during the main run")
+        save_json(s, d / "summary.json")
+        print(f"[latency] {name}: prefill512 {lat['prefill_512']['median']:.1f} ms, prefill2048 "
+              f"{lat['prefill_2048']['median']:.1f} ms, decode64 {lat['decode_64']['median']:.1f} ms (medians)",
+              flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--steps", nargs="+", default=["all"], choices=ALL_STEPS + ["all"])
+    ap.add_argument("--steps", nargs="+", default=["all"], choices=ALL_STEPS + ["all", "latency"],
+                    help="'all' runs every experiment step; 'latency' (separate) re-measures timing for finished conditions")
+    ap.add_argument("--latency-warmup", type=int, default=3)
     ap.add_argument("--model-id", default=RunConfig.model_id)
     ap.add_argument("--revision", default=None,
                     help="checkpoint commit (default: the model_base commit in the course revision lock)")
@@ -346,6 +399,8 @@ def main():
     for s in ALL_STEPS:
         if s in steps:
             table[s]()
+    if "latency" in args.steps:
+        run_latency(ctx, reps=args.latency_reps, warmup=args.latency_warmup)
 
 
 if __name__ == "__main__":

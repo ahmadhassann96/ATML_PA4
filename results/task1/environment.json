@@ -52,7 +52,7 @@
    0.1,
    0.85
   ],
-  "latency_reps": 5,
+  "latency_reps": 10,
   "latency_warmup": 2,
   "bootstrap_samples": 10000
  },

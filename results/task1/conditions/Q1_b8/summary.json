@@ -1,0 +1,191 @@
+{
+ "name": "Q1_b8",
+ "ppl": {
+  "wikitext2": {
+   "ppl": 16.083986417988665,
+   "mean_nll": 2.777824144592285,
+   "n_scored_tokens": 50000,
+   "n_windows": 437
+  },
+  "c4": {
+   "ppl": 14.968541293866023,
+   "mean_nll": 2.7059507517242434,
+   "n_scored_tokens": 50000,
+   "n_windows": 177
+  }
+ },
+ "dev_c4_train": {
+  "n_scored_tokens": 16352,
+  "mean_nll": 2.5271802704394912,
+  "ppl": 12.51815850313061
+ },
+ "hellaswag": {
+  "n": 512,
+  "acc": 0.462890625,
+  "acc_norm": 0.583984375
+ },
+ "storage": {
+  "representation": "packed int codes + fp16 scales + packed zeros",
+  "eligible_numel": 1310195712,
+  "eligible_nonzero": 1298545910,
+  "eligible_bytes": 1340903424,
+  "eligible_dense_fp16_bytes": 2620391424,
+  "other_fp16_bytes": 467037184,
+  "total_bytes": 1807940608,
+  "total_dense_fp16_bytes": 3087428608,
+  "tied_embeddings_counted_once": true,
+  "quant_detail": {
+   "eligible_packed_bytes": 1340903424,
+   "breakdown": {
+    "codes": 1310195712,
+    "scales": 20471808,
+    "zeros": 10235904,
+    "total": 1340903424
+   },
+   "nominal_bits_per_weight": 8.0,
+   "effective_bits_per_weight": 8.1875,
+   "awq_extra_fp16_scale_bytes": 0
+  },
+  "dense_fp16_reference": {
+   "representation": "dense_fp16 (reconstructed)",
+   "eligible_numel": 1310195712,
+   "eligible_nonzero": 1298545910,
+   "eligible_sparsity": 0.008891650226985348,
+   "eligible_bytes": 2620391424,
+   "eligible_dense_fp16_bytes": 2620391424,
+   "other_fp16_bytes": 467037184,
+   "total_bytes": 3087428608,
+   "total_dense_fp16_bytes": 3087428608,
+   "tied_embeddings_counted_once": true
+  },
+  "zero_after_rounding_fraction": 0.008891650226985348,
+  "eligible_sparsity": 0.0
+ },
+ "latency": {
+  "unit": "ms",
+  "reps": 10,
+  "warmup": 3,
+  "batch_size": 1,
+  "execution": "dense FP16 (PyTorch)",
+  "weights_allocated_bytes": 3097914880,
+  "prefill_512": {
+   "mean": 74.00045000067621,
+   "std": 0.9120504955015031,
+   "median": 73.88920000084909,
+   "min": 72.29630000074394,
+   "max": 75.22210000024643,
+   "all": [
+    73.71649999913643,
+    72.29630000074394,
+    73.07000000218977,
+    74.06190000256174,
+    74.85670000096434,
+    74.66019999992568,
+    73.6880000004021,
+    74.84109999859356,
+    73.5917000019981,
+    75.22210000024643
+   ],
+   "n_outliers_gt_2x_median": 0,
+   "peak_allocated_bytes": 3133312512
+  },
+  "prefill_2048": {
+   "mean": 323.87337000036496,
+   "std": 4.315235269360974,
+   "median": 324.26550000127463,
+   "min": 315.37630000093486,
+   "max": 329.42049999837764,
+   "all": [
+    315.37630000093486,
+    319.8774000011326,
+    321.18550000086543,
+    322.2310999990441,
+    323.3559000000241,
+    325.17510000252514,
+    327.1491999985301,
+    327.51740000094287,
+    327.4453000012727,
+    329.42049999837764
+   ],
+   "n_outliers_gt_2x_median": 0,
+   "peak_allocated_bytes": 3241602560
+  },
+  "decode_64": {
+   "mean": 1786.4884000009624,
+   "std": 8.10591531247217,
+   "median": 1786.9509000011021,
+   "min": 1768.4551000020292,
+   "max": 1797.40590000074,
+   "all": [
+    1783.6079000007885,
+    1787.0393000011973,
+    1782.7778999999282,
+    1787.3507000003883,
+    1797.2996999997122,
+    1797.40590000074,
+    1786.862500001007,
+    1768.4551000020292,
+    1785.2803000023414,
+    1788.8047000014922
+   ],
+   "n_outliers_gt_2x_median": 0,
+   "ms_per_token_mean": 27.913881250015038,
+   "peak_allocated_bytes": 3163219968
+  },
+  "rebuild_check": {
+   "check": "per-block calibration error reproduced",
+   "max_rel_diff_block_error": 0.0
+  }
+ },
+ "compression_seconds": 52.50861690000056,
+ "calibration_tokens": 65536,
+ "latency_original": {
+  "unit": "ms",
+  "reps": 5,
+  "warmup": 2,
+  "batch_size": 1,
+  "execution": "dense FP16 (PyTorch)",
+  "weights_allocated_bytes": 3097914880,
+  "prefill_512": {
+   "mean": 75.48913999999058,
+   "std": 2.4483864170229914,
+   "median": 75.52670000040962,
+   "all": [
+    72.69850000011502,
+    73.44749999992928,
+    75.52670000040962,
+    77.3735000002489,
+    78.39949999925011
+   ],
+   "peak_allocated_bytes": 3133312512
+  },
+  "prefill_2048": {
+   "mean": 332.7328999999736,
+   "std": 7.8239427041157095,
+   "median": 328.34400000047026,
+   "all": [
+    327.705299999252,
+    342.10280000024795,
+    325.255499999912,
+    328.34400000047026,
+    340.25689999998576
+   ],
+   "peak_allocated_bytes": 3241602560
+  },
+  "decode_64": {
+   "mean": 1805.5693199998132,
+   "std": 15.135542940486335,
+   "median": 1810.0055999993856,
+   "all": [
+    1799.6942999998282,
+    1782.1852999995826,
+    1816.0773999998128,
+    1819.8840000004566,
+    1810.0055999993856
+   ],
+   "ms_per_token_mean": 28.21202062499708,
+   "peak_allocated_bytes": 3163219968
+  }
+ },
+ "latency_note": "re-measured in a single dedicated session after all conditions finished; latency_original is the measurement taken during the main run"
+}

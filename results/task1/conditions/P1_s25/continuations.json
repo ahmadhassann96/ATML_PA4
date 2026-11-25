@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "continuation": " Paris. The capital of the United States is Washington, D.C. The capital of Canada is Ottawa. The capital of Australia is Canberra. The capital of New"
+ },
+ {
+  "prompt": "In 1905, Albert Einstein published",
+  "continuation": " a paper in the Annalen der Physik in which he presented the special theory of relativity. The special theory of relativity is a theory of space and"
+ },
+ {
+  "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+  "continuation": "    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n-"
+ },
+ {
+  "prompt": "The three primary colors are",
+  "continuation": " red, green, and blue. The three secondary colors are yellow, cyan, and magenta. The three tints are white, gray, and black."
+ }
+]
